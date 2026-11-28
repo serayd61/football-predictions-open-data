@@ -124,3 +124,4 @@ fixture_id,kickoff_utc,league,league_slug,country,home_team,away_team,home_score
 5105054,2026-11-22T16:00:00.000Z,Eliteserien,eliteserien,Norway,Kristiansund,Sandefjord,2,2,X,0.2951,0.2811,0.4238,1.197,1.476,2,0,dc-1.0,https://footballanalytics.pro/en/matches/kristiansund-vs-sandefjord-5105054
 5105055,2026-11-22T16:00:00.000Z,Eliteserien,eliteserien,Norway,Aalesund,Rosenborg,2,2,X,0.2155,0.187,0.5975,1.652,2.72,2,0,dc-1.0,https://footballanalytics.pro/en/matches/aalesund-vs-rosenborg-5105055
 5105056,2026-11-22T18:15:00.000Z,Eliteserien,eliteserien,Norway,Sarpsborg 08,Lillestrøm,0,2,2,0.3045,0.2918,0.4037,1.159,1.369,2,1,dc-1.0,https://footballanalytics.pro/en/matches/sarpsborg-08-vs-lillestrom-5105056
+5105059,2026-11-28T17:00:00.000Z,Eliteserien,eliteserien,Norway,Rosenborg,Molde,2,1,1,0.619,0.1778,0.2032,2.876,1.682,1,1,dc-1.0,https://footballanalytics.pro/en/matches/rosenborg-vs-molde-5105059

@@ -2,32 +2,32 @@
   "source": "https://footballanalytics.pro/data/all.csv",
   "license": "CC-BY-4.0",
   "first_kickoff_utc": "2026-06-07T15:00:00.000Z",
-  "last_kickoff_utc": "2026-11-29T11:15:00.000Z",
+  "last_kickoff_utc": "2026-11-29T20:00:00.000Z",
   "all": {
-    "matches": 1722,
-    "picks": 1722,
-    "pick_hit_rate": 0.5256,
-    "home_win_rate": 0.4495,
+    "matches": 1756,
+    "picks": 1756,
+    "pick_hit_rate": 0.5262,
+    "home_win_rate": 0.4476,
     "brier": 0.592
   },
   "leagues": {
     "championship": {
       "league": "Championship",
       "country": "England",
-      "matches": 182,
-      "picks": 182,
-      "pick_hit_rate": 0.4341,
-      "home_win_rate": 0.4396,
-      "brier": 0.661
+      "matches": 183,
+      "picks": 183,
+      "pick_hit_rate": 0.4372,
+      "home_win_rate": 0.4426,
+      "brier": 0.659
     },
     "brasileirao": {
       "league": "Brasileirão",
       "country": "Brazil",
-      "matches": 166,
-      "picks": 166,
-      "pick_hit_rate": 0.5181,
-      "home_win_rate": 0.4759,
-      "brier": 0.5899
+      "matches": 168,
+      "picks": 168,
+      "pick_hit_rate": 0.5119,
+      "home_win_rate": 0.4702,
+      "brier": 0.5928
     },
     "1-divisjon": {
       "league": "1. Divisjon",
@@ -41,74 +41,74 @@
     "ekstraklasa": {
       "league": "Ekstraklasa",
       "country": "Poland",
-      "matches": 133,
-      "picks": 133,
-      "pick_hit_rate": 0.5263,
-      "home_win_rate": 0.4887,
-      "brier": 0.5969
+      "matches": 136,
+      "picks": 136,
+      "pick_hit_rate": 0.5294,
+      "home_win_rate": 0.4926,
+      "brier": 0.5961
     },
     "eliteserien": {
       "league": "Eliteserien",
       "country": "Norway",
-      "matches": 126,
-      "picks": 126,
-      "pick_hit_rate": 0.5397,
-      "home_win_rate": 0.4524,
-      "brier": 0.5704
+      "matches": 131,
+      "picks": 131,
+      "pick_hit_rate": 0.5496,
+      "home_win_rate": 0.4656,
+      "brier": 0.5643
     },
     "la-liga": {
       "league": "LaLiga",
       "country": "Spain",
-      "matches": 121,
-      "picks": 121,
-      "pick_hit_rate": 0.5289,
-      "home_win_rate": 0.4298,
-      "brier": 0.5719
+      "matches": 125,
+      "picks": 125,
+      "pick_hit_rate": 0.528,
+      "home_win_rate": 0.416,
+      "brier": 0.5729
     },
     "serie-a": {
       "league": "Serie A",
       "country": "Italy",
-      "matches": 110,
-      "picks": 110,
-      "pick_hit_rate": 0.6273,
-      "home_win_rate": 0.4455,
-      "brier": 0.5161
+      "matches": 114,
+      "picks": 114,
+      "pick_hit_rate": 0.6316,
+      "home_win_rate": 0.4561,
+      "brier": 0.5158
     },
     "eredivisie": {
       "league": "Eredivisie",
       "country": "Netherlands",
-      "matches": 103,
-      "picks": 103,
-      "pick_hit_rate": 0.5146,
-      "home_win_rate": 0.3204,
-      "brier": 0.6081
+      "matches": 107,
+      "picks": 107,
+      "pick_hit_rate": 0.514,
+      "home_win_rate": 0.3084,
+      "brier": 0.6095
     },
     "premier-league": {
       "league": "Premier League",
       "country": "England",
-      "matches": 98,
-      "picks": 98,
-      "pick_hit_rate": 0.449,
-      "home_win_rate": 0.4184,
-      "brier": 0.6348
+      "matches": 104,
+      "picks": 104,
+      "pick_hit_rate": 0.4423,
+      "home_win_rate": 0.3942,
+      "brier": 0.6429
     },
     "liga-portugal": {
       "league": "Liga Portugal",
       "country": "Portugal",
-      "matches": 95,
-      "picks": 95,
-      "pick_hit_rate": 0.5579,
-      "home_win_rate": 0.3789,
-      "brier": 0.539
+      "matches": 96,
+      "picks": 96,
+      "pick_hit_rate": 0.5625,
+      "home_win_rate": 0.3854,
+      "brier": 0.5365
     },
     "superligaen": {
       "league": "Superligaen",
       "country": "Denmark",
-      "matches": 91,
-      "picks": 91,
-      "pick_hit_rate": 0.5275,
-      "home_win_rate": 0.4615,
-      "brier": 0.6221
+      "matches": 95,
+      "picks": 95,
+      "pick_hit_rate": 0.5263,
+      "home_win_rate": 0.4526,
+      "brier": 0.6214
     },
     "super-lig": {
       "league": "Süper Lig",

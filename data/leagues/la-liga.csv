@@ -120,3 +120,7 @@ fixture_id,kickoff_utc,league,league_slug,country,home_team,away_team,home_score
 5868135,2026-11-23T20:00:00.000Z,LaLiga,la-liga,Spain,Levante,Elche,1,1,X,0.4662,0.2623,0.2715,1.685,1.244,1,0,dc-1.0,https://footballanalytics.pro/en/matches/levante-vs-elche-5868135
 5868144,2026-11-28T17:30:00.000Z,LaLiga,la-liga,Spain,Elche,Atlético Madrid,2,3,2,0.2278,0.268,0.5043,1.044,1.653,2,1,dc-1.0,https://footballanalytics.pro/en/matches/elche-vs-atletico-madrid-5868144
 5868148,2026-11-28T20:00:00.000Z,LaLiga,la-liga,Spain,Real Madrid,Deportivo Alavés,1,2,2,0.7974,0.141,0.0616,2.743,0.685,1,0,dc-1.0,https://footballanalytics.pro/en/matches/real-madrid-vs-deportivo-alaves-5868148
+5868150,2026-11-29T13:00:00.000Z,LaLiga,la-liga,Spain,Valencia,Osasuna,1,1,X,0.4688,0.2977,0.2335,1.397,0.915,1,0,dc-1.0,https://footballanalytics.pro/en/matches/valencia-vs-osasuna-5868150
+5868143,2026-11-29T15:15:00.000Z,LaLiga,la-liga,Spain,Deportivo A Coruña,Barcelona,1,5,2,0.1153,0.1688,0.7159,1.043,2.693,2,1,dc-1.0,https://footballanalytics.pro/en/matches/deportivo-a-coruna-vs-barcelona-5868143
+5868142,2026-11-29T17:30:00.000Z,LaLiga,la-liga,Spain,Celta Vigo,Villarreal,1,2,2,0.3364,0.3055,0.3581,1.159,1.203,2,1,dc-1.0,https://footballanalytics.pro/en/matches/celta-vigo-vs-villarreal-5868142
+5868149,2026-11-29T20:00:00.000Z,LaLiga,la-liga,Spain,Real Sociedad,Sevilla,2,4,2,0.5331,0.2226,0.2442,2.169,1.441,1,0,dc-1.0,https://footballanalytics.pro/en/matches/real-sociedad-vs-sevilla-5868149

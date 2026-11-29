@@ -125,3 +125,8 @@ fixture_id,kickoff_utc,league,league_slug,country,home_team,away_team,home_score
 5105055,2026-11-22T16:00:00.000Z,Eliteserien,eliteserien,Norway,Aalesund,Rosenborg,2,2,X,0.2155,0.187,0.5975,1.652,2.72,2,0,dc-1.0,https://footballanalytics.pro/en/matches/aalesund-vs-rosenborg-5105055
 5105056,2026-11-22T18:15:00.000Z,Eliteserien,eliteserien,Norway,Sarpsborg 08,Lillestrøm,0,2,2,0.3045,0.2918,0.4037,1.159,1.369,2,1,dc-1.0,https://footballanalytics.pro/en/matches/sarpsborg-08-vs-lillestrom-5105056
 5105059,2026-11-28T17:00:00.000Z,Eliteserien,eliteserien,Norway,Rosenborg,Molde,2,1,1,0.619,0.1778,0.2032,2.876,1.682,1,1,dc-1.0,https://footballanalytics.pro/en/matches/rosenborg-vs-molde-5105059
+5105061,2026-11-29T13:30:00.000Z,Eliteserien,eliteserien,Norway,Fredrikstad,Aalesund,4,3,1,0.4476,0.2457,0.3067,1.831,1.494,1,1,dc-1.0,https://footballanalytics.pro/en/matches/fredrikstad-vs-aalesund-5105061
+5105060,2026-11-29T16:00:00.000Z,Eliteserien,eliteserien,Norway,Brann,Kristiansund,2,0,1,0.701,0.1741,0.1248,2.654,1.084,1,1,dc-1.0,https://footballanalytics.pro/en/matches/brann-vs-kristiansund-5105060
+5105062,2026-11-29T16:00:00.000Z,Eliteserien,eliteserien,Norway,Sandefjord,Tromsø,2,2,X,0.4093,0.2754,0.3153,1.5,1.293,1,0,dc-1.0,https://footballanalytics.pro/en/matches/sandefjord-vs-tromso-5105062
+5105063,2026-11-29T16:00:00.000Z,Eliteserien,eliteserien,Norway,Start,Sarpsborg 08,2,1,1,0.3693,0.2834,0.3473,1.367,1.319,1,1,dc-1.0,https://footballanalytics.pro/en/matches/start-vs-sarpsborg-08-5105063
+5105058,2026-11-29T18:15:00.000Z,Eliteserien,eliteserien,Norway,Viking,Vålerenga,7,2,1,0.7918,0.1286,0.0796,3.209,1.024,1,1,dc-1.0,https://footballanalytics.pro/en/matches/viking-vs-valerenga-5105058

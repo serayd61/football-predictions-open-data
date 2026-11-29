@@ -164,3 +164,4 @@ fixture_id,kickoff_utc,league,league_slug,country,home_team,away_team,home_score
 5103733,2026-11-24T21:00:00.000Z,Brasileirão,brasileirao,Brazil,Chapecoense,Palmeiras,3,0,1,0.0634,0.1641,0.7725,0.574,2.398,2,0,dc-1.0,https://footballanalytics.pro/en/matches/chapecoense-vs-palmeiras-5103733
 5103719,2026-11-25T23:00:00.000Z,Brasileirão,brasileirao,Brazil,Atlético-MG,Corinthians,1,1,X,0.465,0.3075,0.2275,1.328,0.853,1,0,dc-1.0,https://footballanalytics.pro/en/matches/atletico-mg-vs-corinthians-5103719
 5103726,2026-11-26T23:00:00.000Z,Brasileirão,brasileirao,Brazil,São Paulo,Remo,3,1,1,0.5146,0.2858,0.1997,1.502,0.846,1,1,dc-1.0,https://footballanalytics.pro/en/matches/sao-paulo-vs-remo-5103726
+5103725,2026-11-29T00:00:00.000Z,Brasileirão,brasileirao,Brazil,Botafogo,Bahia,1,2,2,0.3824,0.2817,0.3359,1.405,1.304,1,0,dc-1.0,https://footballanalytics.pro/en/matches/botafogo-vs-bahia-5103725

@@ -2,13 +2,13 @@
   "source": "https://footballanalytics.pro/data/all.csv",
   "license": "CC-BY-4.0",
   "first_kickoff_utc": "2026-06-07T15:00:00.000Z",
-  "last_kickoff_utc": "2026-11-28T19:15:00.000Z",
+  "last_kickoff_utc": "2026-11-29T11:15:00.000Z",
   "all": {
-    "matches": 1716,
-    "picks": 1716,
-    "pick_hit_rate": 0.5262,
-    "home_win_rate": 0.4505,
-    "brier": 0.5913
+    "matches": 1722,
+    "picks": 1722,
+    "pick_hit_rate": 0.5256,
+    "home_win_rate": 0.4495,
+    "brier": 0.592
   },
   "leagues": {
     "championship": {
@@ -23,11 +23,11 @@
     "brasileirao": {
       "league": "Brasileirão",
       "country": "Brazil",
-      "matches": 165,
-      "picks": 165,
-      "pick_hit_rate": 0.5212,
-      "home_win_rate": 0.4788,
-      "brier": 0.5894
+      "matches": 166,
+      "picks": 166,
+      "pick_hit_rate": 0.5181,
+      "home_win_rate": 0.4759,
+      "brier": 0.5899
     },
     "1-divisjon": {
       "league": "1. Divisjon",
@@ -59,29 +59,29 @@
     "la-liga": {
       "league": "LaLiga",
       "country": "Spain",
-      "matches": 120,
-      "picks": 120,
-      "pick_hit_rate": 0.5333,
-      "home_win_rate": 0.4333,
-      "brier": 0.5639
+      "matches": 121,
+      "picks": 121,
+      "pick_hit_rate": 0.5289,
+      "home_win_rate": 0.4298,
+      "brier": 0.5719
     },
     "serie-a": {
       "league": "Serie A",
       "country": "Italy",
-      "matches": 109,
-      "picks": 109,
-      "pick_hit_rate": 0.6239,
-      "home_win_rate": 0.4404,
-      "brier": 0.5195
+      "matches": 110,
+      "picks": 110,
+      "pick_hit_rate": 0.6273,
+      "home_win_rate": 0.4455,
+      "brier": 0.5161
     },
     "eredivisie": {
       "league": "Eredivisie",
       "country": "Netherlands",
-      "matches": 101,
-      "picks": 101,
-      "pick_hit_rate": 0.5149,
-      "home_win_rate": 0.3267,
-      "brier": 0.6044
+      "matches": 103,
+      "picks": 103,
+      "pick_hit_rate": 0.5146,
+      "home_win_rate": 0.3204,
+      "brier": 0.6081
     },
     "premier-league": {
       "league": "Premier League",
@@ -95,11 +95,11 @@
     "liga-portugal": {
       "league": "Liga Portugal",
       "country": "Portugal",
-      "matches": 94,
-      "picks": 94,
-      "pick_hit_rate": 0.5638,
-      "home_win_rate": 0.383,
-      "brier": 0.536
+      "matches": 95,
+      "picks": 95,
+      "pick_hit_rate": 0.5579,
+      "home_win_rate": 0.3789,
+      "brier": 0.539
     },
     "superligaen": {
       "league": "Superligaen",

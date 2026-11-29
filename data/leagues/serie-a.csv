@@ -108,3 +108,4 @@ fixture_id,kickoff_utc,league,league_slug,country,home_team,away_team,home_score
 5749751,2026-11-22T19:45:00.000Z,Serie A,serie-a,Italy,Atalanta,Inter,4,4,X,0.1739,0.2101,0.6161,1.155,2.271,2,0,dc-1.0,https://footballanalytics.pro/en/matches/atalanta-vs-inter-5749751
 5749756,2026-11-23T19:45:00.000Z,Serie A,serie-a,Italy,Monza,Fiorentina,3,0,1,0.337,0.221,0.442,1.849,2.121,2,0,dc-1.0,https://footballanalytics.pro/en/matches/monza-vs-fiorentina-5749756
 5749767,2026-11-28T17:00:00.000Z,Serie A,serie-a,Italy,Torino,Lazio,1,2,2,0.1923,0.257,0.5506,0.953,1.752,2,1,dc-1.0,https://footballanalytics.pro/en/matches/torino-vs-lazio-5749767
+5749764,2026-11-28T19:45:00.000Z,Serie A,serie-a,Italy,Inter,Genoa,4,0,1,0.7016,0.1837,0.1147,2.452,0.923,1,1,dc-1.0,https://footballanalytics.pro/en/matches/inter-vs-genoa-5749764

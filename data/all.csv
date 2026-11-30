@@ -1755,3 +1755,4 @@ fixture_id,kickoff_utc,league,league_slug,country,home_team,away_team,home_score
 5804050,2026-11-29T19:15:00.000Z,Ekstraklasa,ekstraklasa,Poland,Jagiellonia Białystok,Radomiak Radom,2,1,1,0.595,0.226,0.179,2.075,1.071,1,1,dc-1.0,https://footballanalytics.pro/en/matches/jagiellonia-bia-ystok-vs-radomiak-radom-5804050
 5749762,2026-11-29T19:45:00.000Z,Serie A,serie-a,Italy,Como,Juventus,3,0,1,0.4564,0.3121,0.2315,1.294,0.848,1,1,dc-1.0,https://footballanalytics.pro/en/matches/como-vs-juventus-5749762
 5868149,2026-11-29T20:00:00.000Z,LaLiga,la-liga,Spain,Real Sociedad,Sevilla,2,4,2,0.5331,0.2226,0.2442,2.169,1.441,1,0,dc-1.0,https://footballanalytics.pro/en/matches/real-sociedad-vs-sevilla-5868149
+5887687,2026-11-29T20:30:00.000Z,Liga Portugal,liga-portugal,Portugal,FC Porto,Sporting CP,2,0,1,0.4861,0.2807,0.2332,1.536,0.996,1,1,dc-1.0,https://footballanalytics.pro/en/matches/fc-porto-vs-sporting-cp-5887687

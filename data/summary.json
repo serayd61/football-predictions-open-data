@@ -2,13 +2,13 @@
   "source": "https://footballanalytics.pro/data/all.csv",
   "license": "CC-BY-4.0",
   "first_kickoff_utc": "2026-06-07T15:00:00.000Z",
-  "last_kickoff_utc": "2026-11-29T20:00:00.000Z",
+  "last_kickoff_utc": "2026-11-29T20:30:00.000Z",
   "all": {
-    "matches": 1756,
-    "picks": 1756,
-    "pick_hit_rate": 0.5262,
-    "home_win_rate": 0.4476,
-    "brier": 0.592
+    "matches": 1757,
+    "picks": 1757,
+    "pick_hit_rate": 0.5265,
+    "home_win_rate": 0.4479,
+    "brier": 0.5919
   },
   "leagues": {
     "championship": {
@@ -95,11 +95,11 @@
     "liga-portugal": {
       "league": "Liga Portugal",
       "country": "Portugal",
-      "matches": 96,
-      "picks": 96,
-      "pick_hit_rate": 0.5625,
-      "home_win_rate": 0.3854,
-      "brier": 0.5365
+      "matches": 97,
+      "picks": 97,
+      "pick_hit_rate": 0.567,
+      "home_win_rate": 0.3918,
+      "brier": 0.5351
     },
     "superligaen": {
       "league": "Superligaen",

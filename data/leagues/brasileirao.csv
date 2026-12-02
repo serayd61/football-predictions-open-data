@@ -167,3 +167,7 @@ fixture_id,kickoff_utc,league,league_slug,country,home_team,away_team,home_score
 5103725,2026-11-29T00:00:00.000Z,Brasileirão,brasileirao,Brazil,Botafogo,Bahia,1,2,2,0.3824,0.2817,0.3359,1.405,1.304,1,0,dc-1.0,https://footballanalytics.pro/en/matches/botafogo-vs-bahia-5103725
 5103731,2026-11-29T19:00:00.000Z,Brasileirão,brasileirao,Brazil,Coritiba,Flamengo,2,2,X,0.1303,0.2224,0.6474,0.804,2.017,2,0,dc-1.0,https://footballanalytics.pro/en/matches/coritiba-vs-flamengo-5103731
 5103732,2026-11-29T19:00:00.000Z,Brasileirão,brasileirao,Brazil,Vitória,Santos,2,3,2,0.3627,0.2834,0.3539,1.354,1.335,1,0,dc-1.0,https://footballanalytics.pro/en/matches/vitoria-vs-santos-5103732
+5103727,2026-11-29T21:30:00.000Z,Brasileirão,brasileirao,Brazil,Corinthians,Grêmio,3,1,1,0.4628,0.3029,0.2343,1.357,0.894,1,1,dc-1.0,https://footballanalytics.pro/en/matches/corinthians-vs-gremio-5103727
+5103728,2026-11-29T21:30:00.000Z,Brasileirão,brasileirao,Brazil,Mirassol,Athletico Paranaense,3,0,1,0.4127,0.2798,0.3075,1.47,1.241,1,1,dc-1.0,https://footballanalytics.pro/en/matches/mirassol-vs-athletico-paranaense-5103728
+5103730,2026-11-29T21:30:00.000Z,Brasileirão,brasileirao,Brazil,Internacional,RB Bragantino,1,0,1,0.3848,0.2948,0.3204,1.318,1.183,1,1,dc-1.0,https://footballanalytics.pro/en/matches/internacional-vs-rb-bragantino-5103730
+5103729,2026-11-29T22:30:00.000Z,Brasileirão,brasileirao,Brazil,Atlético-MG,Vasco da Gama,0,2,2,0.4918,0.28,0.2282,1.544,0.981,1,0,dc-1.0,https://footballanalytics.pro/en/matches/atletico-mg-vs-vasco-da-gama-5103729

@@ -130,3 +130,4 @@ fixture_id,kickoff_utc,league,league_slug,country,home_team,away_team,home_score
 5105062,2026-11-29T16:00:00.000Z,Eliteserien,eliteserien,Norway,Sandefjord,Tromsø,2,2,X,0.4093,0.2754,0.3153,1.5,1.293,1,0,dc-1.0,https://footballanalytics.pro/en/matches/sandefjord-vs-tromso-5105062
 5105063,2026-11-29T16:00:00.000Z,Eliteserien,eliteserien,Norway,Start,Sarpsborg 08,2,1,1,0.3693,0.2834,0.3473,1.367,1.319,1,1,dc-1.0,https://footballanalytics.pro/en/matches/start-vs-sarpsborg-08-5105063
 5105058,2026-11-29T18:15:00.000Z,Eliteserien,eliteserien,Norway,Viking,Vålerenga,7,2,1,0.7918,0.1286,0.0796,3.209,1.024,1,1,dc-1.0,https://footballanalytics.pro/en/matches/viking-vs-valerenga-5105058
+5105064,2026-11-30T18:00:00.000Z,Eliteserien,eliteserien,Norway,Lillestrøm,Hamarkameratene,2,0,1,0.6092,0.2332,0.1576,1.959,0.907,1,1,dc-1.0,https://footballanalytics.pro/en/matches/lillestrom-vs-hamarkameratene-5105064

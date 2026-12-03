@@ -2,13 +2,13 @@
   "source": "https://footballanalytics.pro/data/all.csv",
   "license": "CC-BY-4.0",
   "first_kickoff_utc": "2026-06-07T15:00:00.000Z",
-  "last_kickoff_utc": "2026-12-01T20:00:00.000Z",
+  "last_kickoff_utc": "2026-12-03T00:30:00.000Z",
   "all": {
-    "matches": 1770,
-    "picks": 1770,
-    "pick_hit_rate": 0.5271,
-    "home_win_rate": 0.4486,
-    "brier": 0.5916
+    "matches": 1790,
+    "picks": 1790,
+    "pick_hit_rate": 0.5291,
+    "home_win_rate": 0.4503,
+    "brier": 0.591
   },
   "leagues": {
     "championship": {
@@ -23,11 +23,11 @@
     "brasileirao": {
       "league": "Brasileirão",
       "country": "Brazil",
-      "matches": 172,
-      "picks": 172,
-      "pick_hit_rate": 0.5174,
-      "home_win_rate": 0.4767,
-      "brier": 0.5932
+      "matches": 182,
+      "picks": 182,
+      "pick_hit_rate": 0.5275,
+      "home_win_rate": 0.4835,
+      "brier": 0.5975
     },
     "1-divisjon": {
       "league": "1. Divisjon",
@@ -59,11 +59,11 @@
     "la-liga": {
       "league": "LaLiga",
       "country": "Spain",
-      "matches": 126,
-      "picks": 126,
-      "pick_hit_rate": 0.5238,
-      "home_win_rate": 0.4127,
-      "brier": 0.5736
+      "matches": 128,
+      "picks": 128,
+      "pick_hit_rate": 0.5312,
+      "home_win_rate": 0.4141,
+      "brier": 0.5674
     },
     "serie-a": {
       "league": "Serie A",
@@ -74,6 +74,15 @@
       "home_win_rate": 0.4483,
       "brier": 0.5123
     },
+    "premier-league": {
+      "league": "Premier League",
+      "country": "England",
+      "matches": 113,
+      "picks": 113,
+      "pick_hit_rate": 0.4602,
+      "home_win_rate": 0.4159,
+      "brier": 0.6284
+    },
     "eredivisie": {
       "league": "Eredivisie",
       "country": "Netherlands",
@@ -82,15 +91,6 @@
       "pick_hit_rate": 0.514,
       "home_win_rate": 0.3084,
       "brier": 0.6095
-    },
-    "premier-league": {
-      "league": "Premier League",
-      "country": "England",
-      "matches": 105,
-      "picks": 105,
-      "pick_hit_rate": 0.4476,
-      "home_win_rate": 0.4,
-      "brier": 0.6408
     },
     "liga-portugal": {
       "league": "Liga Portugal",

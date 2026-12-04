@@ -14,7 +14,7 @@ Nothing is filtered by outcome. The losing picks are in the file next to the win
 ## Current snapshot
 
 <!-- stats:start -->
-**1,790 settled matches · 17 competitions · 2026-06-07 to 2026-12-03**
+**1,791 settled matches · 17 competitions · 2026-06-07 to 2026-12-09**
 
 | | Value | Reference |
 |---|---|---|
@@ -28,9 +28,9 @@ Nothing is filtered by outcome. The losing picks are in the file next to the win
 | 1. Divisjon | 161 | 55.3% | 0.5748 | [`1-divisjon.csv`](data/leagues/1-divisjon.csv) |
 | Ekstraklasa | 137 | 52.5% | 0.5973 | [`ekstraklasa.csv`](data/leagues/ekstraklasa.csv) |
 | Eliteserien | 132 | 55.3% | 0.5617 | [`eliteserien.csv`](data/leagues/eliteserien.csv) |
-| LaLiga | 128 | 53.1% | 0.5674 | [`la-liga.csv`](data/leagues/la-liga.csv) |
+| LaLiga | 128 | 53.1% | 0.5670 | [`la-liga.csv`](data/leagues/la-liga.csv) |
 | Serie A | 116 | 63.8% | 0.5123 | [`serie-a.csv`](data/leagues/serie-a.csv) |
-| Premier League | 113 | 46.0% | 0.6284 | [`premier-league.csv`](data/leagues/premier-league.csv) |
+| Premier League | 114 | 45.6% | 0.6289 | [`premier-league.csv`](data/leagues/premier-league.csv) |
 | Eredivisie | 107 | 51.4% | 0.6095 | [`eredivisie.csv`](data/leagues/eredivisie.csv) |
 | Liga Portugal | 99 | 56.6% | 0.5359 | [`liga-portugal.csv`](data/leagues/liga-portugal.csv) |
 | Superligaen | 96 | 52.1% | 0.6243 | [`superligaen.csv`](data/leagues/superligaen.csv) |

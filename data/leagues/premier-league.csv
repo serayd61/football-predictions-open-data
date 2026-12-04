@@ -112,3 +112,4 @@ fixture_id,kickoff_utc,league,league_slug,country,home_team,away_team,home_score
 5795536,2026-12-02T20:15:00.000Z,Premier League,premier-league,England,Aston Villa,Everton,2,1,1,0.4959,0.2695,0.2345,1.636,1.061,1,1,dc-1.0,https://footballanalytics.pro/en/matches/aston-villa-vs-everton-5795536
 5795537,2026-12-02T20:15:00.000Z,Premier League,premier-league,England,Brentford,Arsenal,1,1,X,0.3006,0.3084,0.391,1.059,1.242,2,0,dc-1.0,https://footballanalytics.pro/en/matches/brentford-vs-arsenal-5795537
 5795543,2026-12-02T20:15:00.000Z,Premier League,premier-league,England,Newcastle United,Manchester United,2,1,1,0.4818,0.2357,0.2825,1.981,1.493,1,1,dc-1.0,https://footballanalytics.pro/en/matches/newcastle-united-vs-manchester-united-5795543
+5795544,2026-12-03T20:00:00.000Z,Premier League,premier-league,England,Tottenham Hotspur,Fulham,1,1,X,0.4145,0.3343,0.2512,1.13,0.82,1,0,dc-1.0,https://footballanalytics.pro/en/matches/tottenham-hotspur-vs-fulham-5795544

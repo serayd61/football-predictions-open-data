@@ -58,7 +58,6 @@ fixture_id,kickoff_utc,league,league_slug,country,home_team,away_team,home_score
 5868080,2026-09-20T16:30:00.000Z,LaLiga,la-liga,Spain,Villarreal,Levante,3,1,1,0.6438,0.1979,0.1582,2.406,1.147,1,1,dc-1.0,https://footballanalytics.pro/en/matches/villarreal-vs-levante-5868080
 5868079,2026-09-20T19:00:00.000Z,LaLiga,la-liga,Spain,Valencia,Real Sociedad,2,3,2,0.413,0.2753,0.3117,1.507,1.283,1,0,dc-1.0,https://footballanalytics.pro/en/matches/valencia-vs-real-sociedad-5868079
 5868086,2026-10-09T19:00:00.000Z,LaLiga,la-liga,Spain,Málaga,Espanyol,1,1,X,0.1794,0.3497,0.4709,0.574,1.1,2,0,dc-1.0,https://footballanalytics.pro/en/matches/malaga-vs-espanyol-5868086
-5868088,2026-10-10T12:00:00.000Z,LaLiga,la-liga,Spain,Rayo Vallecano,Athletic Club,0,0,X,0.4584,0.2935,0.2481,1.42,0.983,1,0,dc-1.0,https://footballanalytics.pro/en/matches/rayo-vallecano-vs-athletic-club-5868088
 5868081,2026-10-10T14:15:00.000Z,LaLiga,la-liga,Spain,Deportivo Alavés,Atlético Madrid,1,2,2,0.321,0.2763,0.4027,1.302,1.482,2,1,dc-1.0,https://footballanalytics.pro/en/matches/deportivo-alaves-vs-atletico-madrid-5868081
 5868084,2026-10-10T16:30:00.000Z,LaLiga,la-liga,Spain,Barcelona,Getafe,3,0,1,0.7934,0.1596,0.047,2.306,0.429,1,1,dc-1.0,https://footballanalytics.pro/en/matches/barcelona-vs-getafe-5868084
 5868089,2026-10-10T19:00:00.000Z,LaLiga,la-liga,Spain,Real Madrid,Villarreal,1,0,1,0.6727,0.1843,0.1429,2.566,1.147,1,1,dc-1.0,https://footballanalytics.pro/en/matches/real-madrid-vs-villarreal-5868089
@@ -127,3 +126,4 @@ fixture_id,kickoff_utc,league,league_slug,country,home_team,away_team,home_score
 5868145,2026-11-30T20:00:00.000Z,LaLiga,la-liga,Spain,Espanyol,Getafe,0,0,X,0.4664,0.3555,0.1781,1.071,0.557,1,0,dc-1.0,https://footballanalytics.pro/en/matches/espanyol-vs-getafe-5868145
 5868239,2026-12-02T18:00:00.000Z,LaLiga,la-liga,Spain,Real Sociedad,Real Madrid,0,4,2,0.1611,0.1887,0.6501,1.248,2.558,2,1,dc-1.0,https://footballanalytics.pro/en/matches/real-sociedad-vs-real-madrid-5868239
 5868237,2026-12-02T20:30:00.000Z,LaLiga,la-liga,Spain,Barcelona,Atlético Madrid,2,1,1,0.6752,0.1769,0.1478,2.711,1.254,1,1,dc-1.0,https://footballanalytics.pro/en/matches/barcelona-vs-atletico-madrid-5868237
+5868088,2026-12-09T19:00:00.000Z,LaLiga,la-liga,Spain,Rayo Vallecano,Athletic Club,0,0,X,0.3956,0.309,0.2954,1.246,1.043,1,0,dc-1.0,https://footballanalytics.pro/en/matches/rayo-vallecano-vs-athletic-club-5868088

@@ -2,12 +2,12 @@
   "source": "https://footballanalytics.pro/data/all.csv",
   "license": "CC-BY-4.0",
   "first_kickoff_utc": "2026-06-07T15:00:00.000Z",
-  "last_kickoff_utc": "2026-12-03T00:30:00.000Z",
+  "last_kickoff_utc": "2026-12-09T19:00:00.000Z",
   "all": {
-    "matches": 1790,
-    "picks": 1790,
-    "pick_hit_rate": 0.5291,
-    "home_win_rate": 0.4503,
+    "matches": 1791,
+    "picks": 1791,
+    "pick_hit_rate": 0.5288,
+    "home_win_rate": 0.45,
     "brier": 0.591
   },
   "leagues": {
@@ -63,7 +63,7 @@
       "picks": 128,
       "pick_hit_rate": 0.5312,
       "home_win_rate": 0.4141,
-      "brier": 0.5674
+      "brier": 0.567
     },
     "serie-a": {
       "league": "Serie A",
@@ -77,11 +77,11 @@
     "premier-league": {
       "league": "Premier League",
       "country": "England",
-      "matches": 113,
-      "picks": 113,
-      "pick_hit_rate": 0.4602,
-      "home_win_rate": 0.4159,
-      "brier": 0.6284
+      "matches": 114,
+      "picks": 114,
+      "pick_hit_rate": 0.4561,
+      "home_win_rate": 0.4123,
+      "brier": 0.6289
     },
     "eredivisie": {
       "league": "Eredivisie",

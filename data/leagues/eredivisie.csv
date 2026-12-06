@@ -110,3 +110,4 @@ fixture_id,kickoff_utc,league,league_slug,country,home_team,away_team,home_score
 5781823,2026-12-05T15:30:00.000Z,Eredivisie,eredivisie,Netherlands,Willem II,Feyenoord,1,0,1,0.0374,0.0827,0.8799,0.808,3.748,2,0,dc-1.0,https://footballanalytics.pro/en/matches/willem-ii-vs-feyenoord-5781823
 5781830,2026-12-05T17:45:00.000Z,Eredivisie,eredivisie,Netherlands,Sparta Rotterdam,NEC Nijmegen,0,3,2,0.2272,0.2163,0.5565,1.412,2.251,2,1,dc-1.0,https://footballanalytics.pro/en/matches/sparta-rotterdam-vs-nec-nijmegen-5781830
 5781824,2026-12-05T19:00:00.000Z,Eredivisie,eredivisie,Netherlands,AZ Alkmaar,PSV Eindhoven,1,2,2,0.1919,0.1971,0.611,1.385,2.501,2,1,dc-1.0,https://footballanalytics.pro/en/matches/az-alkmaar-vs-psv-eindhoven-5781824
+5781829,2026-12-05T20:00:00.000Z,Eredivisie,eredivisie,Netherlands,Fortuna Sittard,PEC Zwolle,0,0,X,0.4895,0.2622,0.2484,1.701,1.159,1,0,dc-1.0,https://footballanalytics.pro/en/matches/fortuna-sittard-vs-pec-zwolle-5781829

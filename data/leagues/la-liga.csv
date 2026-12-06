@@ -131,4 +131,8 @@ fixture_id,kickoff_utc,league,league_slug,country,home_team,away_team,home_score
 5868158,2026-12-05T15:15:00.000Z,LaLiga,la-liga,Spain,Rayo Vallecano,Levante,2,1,1,0.4681,0.2875,0.2444,1.472,1,1,1,dc-1.0,https://footballanalytics.pro/en/matches/rayo-vallecano-vs-levante-5868158
 5868160,2026-12-05T17:30:00.000Z,LaLiga,la-liga,Spain,Villarreal,Real Sociedad,3,1,1,0.6567,0.1804,0.1628,2.705,1.341,1,1,dc-1.0,https://footballanalytics.pro/en/matches/villarreal-vs-real-sociedad-5868160
 5868154,2026-12-05T20:00:00.000Z,LaLiga,la-liga,Spain,Barcelona,Celta Vigo,4,1,1,0.8179,0.1249,0.0571,3.001,0.744,1,1,dc-1.0,https://footballanalytics.pro/en/matches/barcelona-vs-celta-vigo-5868154
-5868088,2026-12-09T19:00:00.000Z,LaLiga,la-liga,Spain,Rayo Vallecano,Athletic Club,0,0,X,0.3944,0.3098,0.2958,1.239,1.04,1,0,dc-1.0,https://footballanalytics.pro/en/matches/rayo-vallecano-vs-athletic-club-5868088
+5868156,2026-12-06T13:00:00.000Z,LaLiga,la-liga,Spain,Osasuna,Elche,2,0,1,0.36,0.2864,0.3537,1.327,1.314,1,1,dc-1.0,https://footballanalytics.pro/en/matches/osasuna-vs-elche-5868156
+5868152,2026-12-06T15:15:00.000Z,LaLiga,la-liga,Spain,Athletic Club,Real Madrid,1,1,X,0.1547,0.2354,0.61,0.879,1.931,2,0,dc-1.0,https://footballanalytics.pro/en/matches/athletic-club-vs-real-madrid-5868152
+5868155,2026-12-06T17:30:00.000Z,LaLiga,la-liga,Spain,Getafe,Valencia,0,3,2,0.3062,0.3901,0.3037,0.761,0.757,X,0,dc-1.0,https://footballanalytics.pro/en/matches/getafe-vs-valencia-5868155
+5868153,2026-12-06T20:00:00.000Z,LaLiga,la-liga,Spain,Atlético Madrid,Real Betis,5,6,2,0.5598,0.2502,0.19,1.819,0.98,1,0,dc-1.0,https://footballanalytics.pro/en/matches/atletico-madrid-vs-real-betis-5868153
+5868088,2026-12-09T19:00:00.000Z,LaLiga,la-liga,Spain,Rayo Vallecano,Athletic Club,0,0,X,0.4004,0.3082,0.2914,1.257,1.036,1,0,dc-1.0,https://footballanalytics.pro/en/matches/rayo-vallecano-vs-athletic-club-5868088

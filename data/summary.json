@@ -63,7 +63,7 @@
       "picks": 137,
       "pick_hit_rate": 0.5255,
       "home_win_rate": 0.4161,
-      "brier": 0.5699
+      "brier": 0.5698
     },
     "premier-league": {
       "league": "Premier League",

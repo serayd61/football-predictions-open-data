@@ -28,7 +28,7 @@ Nothing is filtered by outcome. The losing picks are in the file next to the win
 | 1. Divisjon | 161 | 55.3% | 0.5748 | [`1-divisjon.csv`](data/leagues/1-divisjon.csv) |
 | Ekstraklasa | 145 | 51.7% | 0.6036 | [`ekstraklasa.csv`](data/leagues/ekstraklasa.csv) |
 | Eliteserien | 140 | 55.0% | 0.5621 | [`eliteserien.csv`](data/leagues/eliteserien.csv) |
-| LaLiga | 137 | 52.5% | 0.5699 | [`la-liga.csv`](data/leagues/la-liga.csv) |
+| LaLiga | 137 | 52.5% | 0.5698 | [`la-liga.csv`](data/leagues/la-liga.csv) |
 | Premier League | 124 | 43.5% | 0.6353 | [`premier-league.csv`](data/leagues/premier-league.csv) |
 | Serie A | 124 | 61.3% | 0.5350 | [`serie-a.csv`](data/leagues/serie-a.csv) |
 | Eredivisie | 115 | 51.3% | 0.6159 | [`eredivisie.csv`](data/leagues/eredivisie.csv) |

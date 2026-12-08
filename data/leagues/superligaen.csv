@@ -100,3 +100,4 @@ fixture_id,kickoff_utc,league,league_slug,country,home_team,away_team,home_score
 5739564,2026-12-06T13:00:00.000Z,Superligaen,superligaen,Denmark,Nordsjælland,Lyngby,0,0,X,0.7587,0.1419,0.0994,3.106,1.133,1,0,dc-1.0,https://footballanalytics.pro/en/matches/nordsj-lland-vs-lyngby-5739564
 5739561,2026-12-06T15:00:00.000Z,Superligaen,superligaen,Denmark,Brøndby IF,OB,2,2,X,0.4737,0.279,0.2472,1.543,1.055,1,0,dc-1.0,https://footballanalytics.pro/en/matches/brondby-if-vs-ob-5739561
 5739565,2026-12-06T17:00:00.000Z,Superligaen,superligaen,Denmark,AC Horsens,FC København,2,2,X,0.2867,0.2507,0.4625,1.383,1.795,2,0,dc-1.0,https://footballanalytics.pro/en/matches/ac-horsens-vs-fc-kobenhavn-5739565
+5739562,2026-12-07T18:00:00.000Z,Superligaen,superligaen,Denmark,Viborg,Sønderjyske,2,0,1,0.6145,0.2196,0.166,2.132,1.039,1,1,dc-1.0,https://footballanalytics.pro/en/matches/viborg-vs-sonderjyske-5739562

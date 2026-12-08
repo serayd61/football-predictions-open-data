@@ -14,12 +14,12 @@ Nothing is filtered by outcome. The losing picks are in the file next to the win
 ## Current snapshot
 
 <!-- stats:start -->
-**1,875 settled matches · 17 competitions · 2026-06-07 to 2026-12-09**
+**1,877 settled matches · 17 competitions · 2026-06-07 to 2026-12-09**
 
 | | Value | Reference |
 |---|---|---|
-| Pick hit rate (1X2) | 52.4% | always picking the home side: 45.0% |
-| Brier score (sum over 1/X/2, lower is better) | 0.5947 | uniform ⅓ guess: 0.6667 |
+| Pick hit rate (1X2) | 52.5% | always picking the home side: 45.1% |
+| Brier score (sum over 1/X/2, lower is better) | 0.5943 | uniform ⅓ guess: 0.6667 |
 
 | Competition | Matches | Pick hit rate | Brier | File |
 |---|---:|---:|---:|---|
@@ -39,7 +39,7 @@ Nothing is filtered by outcome. The losing picks are in the file next to the win
 | Bundesliga | 69 | 55.1% | 0.5973 | [`bundesliga.csv`](data/leagues/bundesliga.csv) |
 | Europa League | 36 | 50.0% | 0.6522 | [`europa-league.csv`](data/leagues/europa-league.csv) |
 | Conference League | 34 | 47.1% | 0.6224 | [`conference-league.csv`](data/leagues/conference-league.csv) |
-| Champions League | 27 | 63.0% | 0.5463 | [`champions-league.csv`](data/leagues/champions-league.csv) |
+| Champions League | 29 | 65.5% | 0.5234 | [`champions-league.csv`](data/leagues/champions-league.csv) |
 <!-- stats:end -->
 
 The files in this repository are refreshed once a day from the canonical source, which itself updates hourly as matches are settled. The commit history goes back to 17 October 2026 and shows each day's additions, so the record can be audited against any earlier date.

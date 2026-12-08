@@ -1873,4 +1873,6 @@ fixture_id,kickoff_utc,league,league_slug,country,home_team,away_team,home_score
 5749772,2026-12-07T19:45:00.000Z,Serie A,serie-a,Italy,Fiorentina,Cagliari,3,1,1,0.3959,0.3127,0.2913,1.224,1.014,1,1,dc-1.0,https://footballanalytics.pro/en/matches/fiorentina-vs-cagliari-5749772
 5868159,2026-12-07T20:00:00.000Z,LaLiga,la-liga,Spain,Sevilla,Málaga,6,1,1,0.6977,0.1912,0.1111,2.329,0.845,1,1,dc-1.0,https://footballanalytics.pro/en/matches/sevilla-vs-malaga-5868159
 5887690,2026-12-07T20:15:00.000Z,Liga Portugal,liga-portugal,Portugal,Alverca,Moreirense,4,2,1,0.4568,0.2955,0.2477,1.404,0.971,1,1,dc-1.0,https://footballanalytics.pro/en/matches/alverca-vs-moreirense-5887690
-5868088,2026-12-09T19:00:00.000Z,LaLiga,la-liga,Spain,Rayo Vallecano,Athletic Club,0,0,X,0.3874,0.3131,0.2995,1.209,1.033,1,0,dc-1.0,https://footballanalytics.pro/en/matches/rayo-vallecano-vs-athletic-club-5868088
+6106329,2026-12-08T17:45:00.000Z,Champions League,champions-league,Europe,Villarreal,Sabah FK,4,2,1,0.5852,0.2154,0.1994,2.239,1.266,1,1,dc-1.0,https://footballanalytics.pro/en/matches/villarreal-vs-sabah-fk-6106329
+6106419,2026-12-08T17:45:00.000Z,Champions League,champions-league,Europe,Viking,Feyenoord,3,2,1,0.6642,0.1728,0.163,2.849,1.425,1,1,dc-1.0,https://footballanalytics.pro/en/matches/viking-vs-feyenoord-6106419
+5868088,2026-12-09T19:00:00.000Z,LaLiga,la-liga,Spain,Rayo Vallecano,Athletic Club,0,0,X,0.3913,0.3136,0.2951,1.212,1.02,1,0,dc-1.0,https://footballanalytics.pro/en/matches/rayo-vallecano-vs-athletic-club-5868088

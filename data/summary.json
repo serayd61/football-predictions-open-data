@@ -4,11 +4,11 @@
   "first_kickoff_utc": "2026-06-07T15:00:00.000Z",
   "last_kickoff_utc": "2026-12-09T19:00:00.000Z",
   "all": {
-    "matches": 1875,
-    "picks": 1875,
-    "pick_hit_rate": 0.5243,
-    "home_win_rate": 0.4501,
-    "brier": 0.5947
+    "matches": 1877,
+    "picks": 1877,
+    "pick_hit_rate": 0.5248,
+    "home_win_rate": 0.4507,
+    "brier": 0.5943
   },
   "leagues": {
     "championship": {
@@ -158,11 +158,11 @@
     "champions-league": {
       "league": "Champions League",
       "country": "Europe",
-      "matches": 27,
-      "picks": 27,
-      "pick_hit_rate": 0.6296,
-      "home_win_rate": 0.4444,
-      "brier": 0.5463
+      "matches": 29,
+      "picks": 29,
+      "pick_hit_rate": 0.6552,
+      "home_win_rate": 0.4828,
+      "brier": 0.5234
     }
   }
 }

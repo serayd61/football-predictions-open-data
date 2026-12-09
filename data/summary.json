@@ -4,21 +4,21 @@
   "first_kickoff_utc": "2026-06-07T15:00:00.000Z",
   "last_kickoff_utc": "2026-12-09T19:00:00.000Z",
   "all": {
-    "matches": 1877,
-    "picks": 1877,
-    "pick_hit_rate": 0.5248,
-    "home_win_rate": 0.4507,
-    "brier": 0.5943
+    "matches": 1892,
+    "picks": 1892,
+    "pick_hit_rate": 0.5222,
+    "home_win_rate": 0.4487,
+    "brier": 0.5961
   },
   "leagues": {
     "championship": {
       "league": "Championship",
       "country": "England",
-      "matches": 195,
-      "picks": 195,
-      "pick_hit_rate": 0.441,
-      "home_win_rate": 0.441,
-      "brier": 0.6601
+      "matches": 203,
+      "picks": 203,
+      "pick_hit_rate": 0.4335,
+      "home_win_rate": 0.4286,
+      "brier": 0.665
     },
     "brasileirao": {
       "league": "Brasileirão",
@@ -137,6 +137,15 @@
       "home_win_rate": 0.5072,
       "brier": 0.5973
     },
+    "champions-league": {
+      "league": "Champions League",
+      "country": "Europe",
+      "matches": 36,
+      "picks": 36,
+      "pick_hit_rate": 0.5556,
+      "home_win_rate": 0.4444,
+      "brier": 0.5889
+    },
     "europa-league": {
       "league": "Europa League",
       "country": "Europe",
@@ -154,15 +163,6 @@
       "pick_hit_rate": 0.4706,
       "home_win_rate": 0.5588,
       "brier": 0.6224
-    },
-    "champions-league": {
-      "league": "Champions League",
-      "country": "Europe",
-      "matches": 29,
-      "picks": 29,
-      "pick_hit_rate": 0.6552,
-      "home_win_rate": 0.4828,
-      "brier": 0.5234
     }
   }
 }

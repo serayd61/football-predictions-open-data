@@ -2,23 +2,23 @@
   "source": "https://footballanalytics.pro/data/all.csv",
   "license": "CC-BY-4.0",
   "first_kickoff_utc": "2026-06-07T15:00:00.000Z",
-  "last_kickoff_utc": "2026-12-09T19:00:00.000Z",
+  "last_kickoff_utc": "2026-12-10T15:30:00.000Z",
   "all": {
-    "matches": 1892,
-    "picks": 1892,
-    "pick_hit_rate": 0.5222,
-    "home_win_rate": 0.4487,
-    "brier": 0.5961
+    "matches": 1906,
+    "picks": 1906,
+    "pick_hit_rate": 0.5205,
+    "home_win_rate": 0.4475,
+    "brier": 0.5976
   },
   "leagues": {
     "championship": {
       "league": "Championship",
       "country": "England",
-      "matches": 203,
-      "picks": 203,
-      "pick_hit_rate": 0.4335,
-      "home_win_rate": 0.4286,
-      "brier": 0.665
+      "matches": 207,
+      "picks": 207,
+      "pick_hit_rate": 0.43,
+      "home_win_rate": 0.43,
+      "brier": 0.669
     },
     "brasileirao": {
       "league": "Brasileirão",
@@ -140,11 +140,11 @@
     "champions-league": {
       "league": "Champions League",
       "country": "Europe",
-      "matches": 36,
-      "picks": 36,
-      "pick_hit_rate": 0.5556,
-      "home_win_rate": 0.4444,
-      "brier": 0.5889
+      "matches": 45,
+      "picks": 45,
+      "pick_hit_rate": 0.4889,
+      "home_win_rate": 0.4,
+      "brier": 0.6306
     },
     "europa-league": {
       "league": "Europa League",
@@ -158,11 +158,11 @@
     "conference-league": {
       "league": "Conference League",
       "country": "Europe",
-      "matches": 34,
-      "picks": 34,
-      "pick_hit_rate": 0.4706,
-      "home_win_rate": 0.5588,
-      "brier": 0.6224
+      "matches": 35,
+      "picks": 35,
+      "pick_hit_rate": 0.4857,
+      "home_win_rate": 0.5429,
+      "brier": 0.6186
     }
   }
 }

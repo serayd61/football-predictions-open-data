@@ -2,13 +2,13 @@
   "source": "https://footballanalytics.pro/data/all.csv",
   "license": "CC-BY-4.0",
   "first_kickoff_utc": "2026-06-07T15:00:00.000Z",
-  "last_kickoff_utc": "2026-12-10T15:30:00.000Z",
+  "last_kickoff_utc": "2026-12-11T17:00:00.000Z",
   "all": {
-    "matches": 1906,
-    "picks": 1906,
-    "pick_hit_rate": 0.5205,
-    "home_win_rate": 0.4475,
-    "brier": 0.5976
+    "matches": 1941,
+    "picks": 1941,
+    "pick_hit_rate": 0.5204,
+    "home_win_rate": 0.4472,
+    "brier": 0.5974
   },
   "leagues": {
     "championship": {
@@ -41,11 +41,11 @@
     "ekstraklasa": {
       "league": "Ekstraklasa",
       "country": "Poland",
-      "matches": 146,
-      "picks": 146,
-      "pick_hit_rate": 0.5205,
-      "home_win_rate": 0.4795,
-      "brier": 0.6025
+      "matches": 147,
+      "picks": 147,
+      "pick_hit_rate": 0.5238,
+      "home_win_rate": 0.4762,
+      "brier": 0.6015
     },
     "eliteserien": {
       "league": "Eliteserien",
@@ -137,6 +137,24 @@
       "home_win_rate": 0.5072,
       "brier": 0.5973
     },
+    "europa-league": {
+      "league": "Europa League",
+      "country": "Europe",
+      "matches": 54,
+      "picks": 54,
+      "pick_hit_rate": 0.5,
+      "home_win_rate": 0.4074,
+      "brier": 0.6293
+    },
+    "conference-league": {
+      "league": "Conference League",
+      "country": "Europe",
+      "matches": 51,
+      "picks": 51,
+      "pick_hit_rate": 0.4902,
+      "home_win_rate": 0.5098,
+      "brier": 0.6121
+    },
     "champions-league": {
       "league": "Champions League",
       "country": "Europe",
@@ -145,24 +163,6 @@
       "pick_hit_rate": 0.4889,
       "home_win_rate": 0.4,
       "brier": 0.6306
-    },
-    "europa-league": {
-      "league": "Europa League",
-      "country": "Europe",
-      "matches": 36,
-      "picks": 36,
-      "pick_hit_rate": 0.5,
-      "home_win_rate": 0.3889,
-      "brier": 0.6522
-    },
-    "conference-league": {
-      "league": "Conference League",
-      "country": "Europe",
-      "matches": 35,
-      "picks": 35,
-      "pick_hit_rate": 0.4857,
-      "home_win_rate": 0.5429,
-      "brier": 0.6186
     }
   }
 }

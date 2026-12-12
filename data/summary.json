@@ -2,23 +2,23 @@
   "source": "https://footballanalytics.pro/data/all.csv",
   "license": "CC-BY-4.0",
   "first_kickoff_utc": "2026-06-07T15:00:00.000Z",
-  "last_kickoff_utc": "2026-12-11T17:00:00.000Z",
+  "last_kickoff_utc": "2026-12-12T18:00:00.000Z",
   "all": {
-    "matches": 1941,
-    "picks": 1941,
-    "pick_hit_rate": 0.5204,
-    "home_win_rate": 0.4472,
-    "brier": 0.5974
+    "matches": 1974,
+    "picks": 1974,
+    "pick_hit_rate": 0.5193,
+    "home_win_rate": 0.4458,
+    "brier": 0.5979
   },
   "leagues": {
     "championship": {
       "league": "Championship",
       "country": "England",
-      "matches": 207,
-      "picks": 207,
-      "pick_hit_rate": 0.43,
-      "home_win_rate": 0.43,
-      "brier": 0.669
+      "matches": 218,
+      "picks": 218,
+      "pick_hit_rate": 0.4358,
+      "home_win_rate": 0.4358,
+      "brier": 0.6647
     },
     "brasileirao": {
       "league": "Brasileirão",
@@ -41,11 +41,20 @@
     "ekstraklasa": {
       "league": "Ekstraklasa",
       "country": "Poland",
-      "matches": 147,
-      "picks": 147,
-      "pick_hit_rate": 0.5238,
-      "home_win_rate": 0.4762,
-      "brier": 0.6015
+      "matches": 150,
+      "picks": 150,
+      "pick_hit_rate": 0.52,
+      "home_win_rate": 0.4733,
+      "brier": 0.6023
+    },
+    "la-liga": {
+      "league": "LaLiga",
+      "country": "Spain",
+      "matches": 142,
+      "picks": 142,
+      "pick_hit_rate": 0.5282,
+      "home_win_rate": 0.4155,
+      "brier": 0.5641
     },
     "eliteserien": {
       "league": "Eliteserien",
@@ -56,50 +65,41 @@
       "home_win_rate": 0.4714,
       "brier": 0.5621
     },
-    "la-liga": {
-      "league": "LaLiga",
-      "country": "Spain",
-      "matches": 138,
-      "picks": 138,
-      "pick_hit_rate": 0.529,
-      "home_win_rate": 0.4203,
-      "brier": 0.5667
-    },
     "serie-a": {
       "league": "Serie A",
       "country": "Italy",
-      "matches": 126,
-      "picks": 126,
-      "pick_hit_rate": 0.6111,
-      "home_win_rate": 0.4603,
+      "matches": 129,
+      "picks": 129,
+      "pick_hit_rate": 0.6124,
+      "home_win_rate": 0.4496,
       "brier": 0.5381
     },
     "premier-league": {
       "league": "Premier League",
       "country": "England",
-      "matches": 124,
-      "picks": 124,
-      "pick_hit_rate": 0.4355,
-      "home_win_rate": 0.4032,
-      "brier": 0.6353
+      "matches": 128,
+      "picks": 128,
+      "pick_hit_rate": 0.4375,
+      "home_win_rate": 0.3906,
+      "brier": 0.638
     },
     "eredivisie": {
       "league": "Eredivisie",
       "country": "Netherlands",
-      "matches": 115,
-      "picks": 115,
-      "pick_hit_rate": 0.513,
-      "home_win_rate": 0.3217,
-      "brier": 0.6159
+      "matches": 117,
+      "picks": 117,
+      "pick_hit_rate": 0.5128,
+      "home_win_rate": 0.3333,
+      "brier": 0.6128
     },
     "liga-portugal": {
       "league": "Liga Portugal",
       "country": "Portugal",
-      "matches": 108,
-      "picks": 108,
-      "pick_hit_rate": 0.5648,
-      "home_win_rate": 0.4074,
-      "brier": 0.5354
+      "matches": 111,
+      "picks": 111,
+      "pick_hit_rate": 0.5495,
+      "home_win_rate": 0.4054,
+      "brier": 0.5436
     },
     "superligaen": {
       "league": "Superligaen",
@@ -131,11 +131,11 @@
     "bundesliga": {
       "league": "Bundesliga",
       "country": "Germany",
-      "matches": 69,
-      "picks": 69,
-      "pick_hit_rate": 0.5507,
-      "home_win_rate": 0.5072,
-      "brier": 0.5973
+      "matches": 72,
+      "picks": 72,
+      "pick_hit_rate": 0.5417,
+      "home_win_rate": 0.5,
+      "brier": 0.6077
     },
     "europa-league": {
       "league": "Europa League",

@@ -128,3 +128,7 @@ fixture_id,kickoff_utc,league,league_slug,country,home_team,away_team,home_score
 5749789,2026-12-11T19:45:00.000Z,Serie A,serie-a,Italy,Udinese,Frosinone,2,3,2,0.227,0.1952,0.5778,1.629,2.587,2,1,dc-1.0,https://footballanalytics.pro/en/matches/udinese-vs-frosinone-5749789
 5749781,2026-12-12T14:00:00.000Z,Serie A,serie-a,Italy,Cagliari,Venezia,0,0,X,0.4746,0.3304,0.195,1.197,0.671,1,0,dc-1.0,https://footballanalytics.pro/en/matches/cagliari-vs-venezia-5749781
 5749786,2026-12-12T17:00:00.000Z,Serie A,serie-a,Italy,Lecce,Sassuolo,0,1,2,0.3528,0.2928,0.3544,1.269,1.273,2,1,dc-1.0,https://footballanalytics.pro/en/matches/lecce-vs-sassuolo-5749786
+5749782,2026-12-12T19:45:00.000Z,Serie A,serie-a,Italy,Como,Bologna,2,1,1,0.5563,0.2859,0.1579,1.489,0.678,1,1,dc-1.0,https://footballanalytics.pro/en/matches/como-vs-bologna-5749782
+5749785,2026-12-13T11:30:00.000Z,Serie A,serie-a,Italy,Lazio,Roma,2,1,1,0.2767,0.2685,0.4548,1.22,1.617,2,0,dc-1.0,https://footballanalytics.pro/en/matches/lazio-vs-roma-5749785
+5749783,2026-12-13T14:00:00.000Z,Serie A,serie-a,Italy,Inter,Torino,3,3,X,0.801,0.1216,0.0774,3.359,1.074,1,0,dc-1.0,https://footballanalytics.pro/en/matches/inter-vs-torino-5749783
+5749788,2026-12-13T17:00:00.000Z,Serie A,serie-a,Italy,Parma,Fiorentina,1,0,1,0.281,0.3207,0.3983,0.952,1.182,2,0,dc-1.0,https://footballanalytics.pro/en/matches/parma-vs-fiorentina-5749788

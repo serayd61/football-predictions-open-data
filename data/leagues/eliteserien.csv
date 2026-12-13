@@ -139,3 +139,11 @@ fixture_id,kickoff_utc,league,league_slug,country,home_team,away_team,home_score
 5105071,2026-12-06T16:00:00.000Z,Eliteserien,eliteserien,Norway,Tromsø,Start,5,0,1,0.6811,0.1957,0.1232,2.32,0.91,1,1,dc-1.0,https://footballanalytics.pro/en/matches/tromso-vs-start-5105071
 5105072,2026-12-06T16:00:00.000Z,Eliteserien,eliteserien,Norway,Kristiansund,Lillestrøm,4,0,1,0.2191,0.2798,0.501,0.948,1.548,2,0,dc-1.0,https://footballanalytics.pro/en/matches/kristiansund-vs-lillestrom-5105072
 5105070,2026-12-06T18:15:00.000Z,Eliteserien,eliteserien,Norway,Hamarkameratene,Sandefjord,3,3,X,0.3602,0.2771,0.3627,1.394,1.399,2,0,dc-1.0,https://footballanalytics.pro/en/matches/hamarkameratene-vs-sandefjord-5105070
+5105073,2026-12-13T16:00:00.000Z,Eliteserien,eliteserien,Norway,Bodø/Glimt,Sarpsborg 08,1,0,1,0.8761,0.0927,0.0312,3.266,0.568,1,1,dc-1.0,https://footballanalytics.pro/en/matches/bodo-glimt-vs-sarpsborg-08-5105073
+5105074,2026-12-13T16:00:00.000Z,Eliteserien,eliteserien,Norway,Brann,Aalesund,0,2,2,0.6744,0.1591,0.1665,3.159,1.631,1,0,dc-1.0,https://footballanalytics.pro/en/matches/brann-vs-aalesund-5105074
+5105075,2026-12-13T16:00:00.000Z,Eliteserien,eliteserien,Norway,Fredrikstad,Molde,2,2,X,0.3271,0.2335,0.4394,1.678,1.957,2,0,dc-1.0,https://footballanalytics.pro/en/matches/fredrikstad-vs-molde-5105075
+5105076,2026-12-13T16:00:00.000Z,Eliteserien,eliteserien,Norway,Lillestrøm,Tromsø,0,3,2,0.417,0.2826,0.3004,1.455,1.203,1,0,dc-1.0,https://footballanalytics.pro/en/matches/lillestrom-vs-tromso-5105076
+5105077,2026-12-13T16:00:00.000Z,Eliteserien,eliteserien,Norway,Rosenborg,KFUM,5,1,1,0.7602,0.1516,0.0883,2.813,0.915,1,1,dc-1.0,https://footballanalytics.pro/en/matches/rosenborg-vs-kfum-5105077
+5105078,2026-12-13T16:00:00.000Z,Eliteserien,eliteserien,Norway,Sandefjord,Vålerenga,3,0,1,0.524,0.2292,0.2469,2.081,1.396,1,1,dc-1.0,https://footballanalytics.pro/en/matches/sandefjord-vs-valerenga-5105078
+5105079,2026-12-13T16:00:00.000Z,Eliteserien,eliteserien,Norway,Start,Kristiansund,1,3,2,0.3729,0.2749,0.3522,1.437,1.391,1,0,dc-1.0,https://footballanalytics.pro/en/matches/start-vs-kristiansund-5105079
+5105080,2026-12-13T16:00:00.000Z,Eliteserien,eliteserien,Norway,Viking,Hamarkameratene,3,0,1,0.8702,0.0865,0.0433,3.781,0.896,1,1,dc-1.0,https://footballanalytics.pro/en/matches/viking-vs-hamarkameratene-5105080

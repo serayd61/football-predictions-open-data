@@ -110,3 +110,6 @@ fixture_id,kickoff_utc,league,league_slug,country,home_team,away_team,home_score
 5887699,2026-12-11T20:15:00.000Z,Liga Portugal,liga-portugal,Portugal,Académico Viseu,Arouca,1,1,X,0.3949,0.2936,0.3115,1.343,1.168,1,0,dc-1.0,https://footballanalytics.pro/en/matches/academico-viseu-vs-arouca-5887699
 5887701,2026-12-12T15:30:00.000Z,Liga Portugal,liga-portugal,Portugal,Estoril,Santa Clara,2,0,1,0.1874,0.2734,0.5391,0.851,1.601,2,0,dc-1.0,https://footballanalytics.pro/en/matches/estoril-vs-santa-clara-5887701
 5887703,2026-12-12T18:00:00.000Z,Liga Portugal,liga-portugal,Portugal,Marítimo,Rio Ave,1,2,2,0.4288,0.2618,0.3094,1.646,1.373,1,0,dc-1.0,https://footballanalytics.pro/en/matches/maritimo-vs-rio-ave-5887703
+5887702,2026-12-12T20:30:00.000Z,Liga Portugal,liga-portugal,Portugal,Gil Vicente,Sporting CP,0,4,2,0.2266,0.2773,0.4962,0.989,1.568,2,1,dc-1.0,https://footballanalytics.pro/en/matches/gil-vicente-vs-sporting-cp-5887702
+5887700,2026-12-13T15:30:00.000Z,Liga Portugal,liga-portugal,Portugal,Casa Pia AC,Nacional,0,1,2,0.308,0.3236,0.3684,1.004,1.122,2,1,dc-1.0,https://footballanalytics.pro/en/matches/casa-pia-ac-vs-nacional-5887700
+5887704,2026-12-13T15:30:00.000Z,Liga Portugal,liga-portugal,Portugal,Moreirense,Famalicão,2,2,X,0.2519,0.2876,0.4604,1.025,1.465,2,0,dc-1.0,https://footballanalytics.pro/en/matches/moreirense-vs-famalicao-5887704

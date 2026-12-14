@@ -144,3 +144,6 @@ fixture_id,kickoff_utc,league,league_slug,country,home_team,away_team,home_score
 5868162,2026-12-12T20:00:00.000Z,LaLiga,la-liga,Spain,Real Betis,Racing Santander,1,1,X,0.7363,0.1439,0.1198,3.232,1.349,1,0,dc-1.0,https://footballanalytics.pro/en/matches/real-betis-vs-racing-santander-5868162
 5868161,2026-12-13T13:00:00.000Z,LaLiga,la-liga,Spain,Atlético Madrid,Valencia,2,2,X,0.6511,0.2162,0.1327,2.094,0.852,1,0,dc-1.0,https://footballanalytics.pro/en/matches/atletico-madrid-vs-valencia-5868161
 5868163,2026-12-13T15:15:00.000Z,LaLiga,la-liga,Spain,Deportivo A Coruña,Athletic Club,1,1,X,0.3575,0.2994,0.3432,1.238,1.209,1,0,dc-1.0,https://footballanalytics.pro/en/matches/deportivo-a-coruna-vs-athletic-club-5868163
+5868169,2026-12-13T17:30:00.000Z,LaLiga,la-liga,Spain,Real Sociedad,Getafe,2,0,1,0.5618,0.2671,0.1711,1.647,0.809,1,1,dc-1.0,https://footballanalytics.pro/en/matches/real-sociedad-vs-getafe-5868169
+5868168,2026-12-13T20:00:00.000Z,LaLiga,la-liga,Spain,Real Madrid,Osasuna,5,0,1,0.8014,0.1438,0.0548,2.618,0.587,1,1,dc-1.0,https://footballanalytics.pro/en/matches/real-madrid-vs-osasuna-5868168
+5868165,2026-12-14T20:00:00.000Z,LaLiga,la-liga,Spain,Espanyol,Celta Vigo,1,1,X,0.3574,0.3486,0.2939,0.988,0.87,1,0,dc-1.0,https://footballanalytics.pro/en/matches/espanyol-vs-celta-vigo-5868165

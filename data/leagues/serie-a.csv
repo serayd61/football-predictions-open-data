@@ -132,3 +132,6 @@ fixture_id,kickoff_utc,league,league_slug,country,home_team,away_team,home_score
 5749785,2026-12-13T11:30:00.000Z,Serie A,serie-a,Italy,Lazio,Roma,2,1,1,0.2767,0.2685,0.4548,1.22,1.617,2,0,dc-1.0,https://footballanalytics.pro/en/matches/lazio-vs-roma-5749785
 5749783,2026-12-13T14:00:00.000Z,Serie A,serie-a,Italy,Inter,Torino,3,3,X,0.801,0.1216,0.0774,3.359,1.074,1,0,dc-1.0,https://footballanalytics.pro/en/matches/inter-vs-torino-5749783
 5749788,2026-12-13T17:00:00.000Z,Serie A,serie-a,Italy,Parma,Fiorentina,1,0,1,0.281,0.3207,0.3983,0.952,1.182,2,0,dc-1.0,https://footballanalytics.pro/en/matches/parma-vs-fiorentina-5749788
+5749787,2026-12-13T19:45:00.000Z,Serie A,serie-a,Italy,Napoli,Milan,1,1,X,0.3483,0.3162,0.3355,1.125,1.099,1,0,dc-1.0,https://footballanalytics.pro/en/matches/napoli-vs-milan-5749787
+5749780,2026-12-14T17:30:00.000Z,Serie A,serie-a,Italy,Atalanta,Genoa,3,0,1,0.52,0.2607,0.2194,1.724,1.051,1,1,dc-1.0,https://footballanalytics.pro/en/matches/atalanta-vs-genoa-5749780
+5749784,2026-12-14T19:45:00.000Z,Serie A,serie-a,Italy,Juventus,Monza,1,2,2,0.6549,0.1926,0.1525,2.47,1.15,1,0,dc-1.0,https://footballanalytics.pro/en/matches/juventus-vs-monza-5749784

@@ -2050,3 +2050,4 @@ fixture_id,kickoff_utc,league,league_slug,country,home_team,away_team,home_score
 5795560,2026-12-14T20:00:00.000Z,Premier League,premier-league,England,Hull City,Tottenham Hotspur,2,0,1,0.4932,0.312,0.1948,1.312,0.728,1,1,dc-1.0,https://footballanalytics.pro/en/matches/hull-city-vs-tottenham-hotspur-5795560
 5868165,2026-12-14T20:00:00.000Z,LaLiga,la-liga,Spain,Espanyol,Celta Vigo,1,1,X,0.3574,0.3486,0.2939,0.988,0.87,1,0,dc-1.0,https://footballanalytics.pro/en/matches/espanyol-vs-celta-vigo-5868165
 5887706,2026-12-14T20:15:00.000Z,Liga Portugal,liga-portugal,Portugal,Benfica,Braga,3,2,1,0.6804,0.1966,0.123,2.306,0.902,1,1,dc-1.0,https://footballanalytics.pro/en/matches/benfica-vs-braga-5887706
+5803943,2026-12-16T20:00:00.000Z,Ekstraklasa,ekstraklasa,Poland,Jagiellonia Białystok,Pogoń Szczecin,1,0,1,0.4188,0.2882,0.293,1.416,1.148,1,1,dc-1.0,https://footballanalytics.pro/en/matches/jagiellonia-bia-ystok-vs-pogon-szczecin-5803943

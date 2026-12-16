@@ -2,13 +2,13 @@
   "source": "https://footballanalytics.pro/data/all.csv",
   "license": "CC-BY-4.0",
   "first_kickoff_utc": "2026-06-07T15:00:00.000Z",
-  "last_kickoff_utc": "2026-12-14T20:15:00.000Z",
+  "last_kickoff_utc": "2026-12-16T20:00:00.000Z",
   "all": {
-    "matches": 2051,
-    "picks": 2051,
-    "pick_hit_rate": 0.5193,
-    "home_win_rate": 0.4466,
-    "brier": 0.5967
+    "matches": 2052,
+    "picks": 2052,
+    "pick_hit_rate": 0.5195,
+    "home_win_rate": 0.4469,
+    "brier": 0.5966
   },
   "leagues": {
     "championship": {
@@ -41,11 +41,11 @@
     "ekstraklasa": {
       "league": "Ekstraklasa",
       "country": "Poland",
-      "matches": 155,
-      "picks": 155,
-      "pick_hit_rate": 0.5226,
-      "home_win_rate": 0.4774,
-      "brier": 0.6019
+      "matches": 156,
+      "picks": 156,
+      "pick_hit_rate": 0.5256,
+      "home_win_rate": 0.4808,
+      "brier": 0.6013
     },
     "eliteserien": {
       "league": "Eliteserien",

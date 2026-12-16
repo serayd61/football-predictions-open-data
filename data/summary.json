@@ -4,11 +4,11 @@
   "first_kickoff_utc": "2026-06-07T15:00:00.000Z",
   "last_kickoff_utc": "2026-12-14T20:15:00.000Z",
   "all": {
-    "matches": 2024,
-    "picks": 2024,
-    "pick_hit_rate": 0.5183,
-    "home_win_rate": 0.4471,
-    "brier": 0.5978
+    "matches": 2051,
+    "picks": 2051,
+    "pick_hit_rate": 0.5193,
+    "home_win_rate": 0.4466,
+    "brier": 0.5967
   },
   "leagues": {
     "championship": {
@@ -23,11 +23,11 @@
     "brasileirao": {
       "league": "Brasileirão",
       "country": "Brazil",
-      "matches": 182,
-      "picks": 182,
-      "pick_hit_rate": 0.5275,
-      "home_win_rate": 0.4835,
-      "brier": 0.5975
+      "matches": 185,
+      "picks": 185,
+      "pick_hit_rate": 0.5243,
+      "home_win_rate": 0.4811,
+      "brier": 0.5991
     },
     "1-divisjon": {
       "league": "1. Divisjon",
@@ -41,11 +41,11 @@
     "ekstraklasa": {
       "league": "Ekstraklasa",
       "country": "Poland",
-      "matches": 154,
-      "picks": 154,
-      "pick_hit_rate": 0.5195,
-      "home_win_rate": 0.474,
-      "brier": 0.6024
+      "matches": 155,
+      "picks": 155,
+      "pick_hit_rate": 0.5226,
+      "home_win_rate": 0.4774,
+      "brier": 0.6019
     },
     "eliteserien": {
       "league": "Eliteserien",
@@ -101,6 +101,15 @@
       "home_win_rate": 0.4103,
       "brier": 0.538
     },
+    "super-lig": {
+      "league": "Süper Lig",
+      "country": "Türkiye",
+      "matches": 113,
+      "picks": 113,
+      "pick_hit_rate": 0.5575,
+      "home_win_rate": 0.4602,
+      "brier": 0.5442
+    },
     "superligaen": {
       "league": "Superligaen",
       "country": "Denmark",
@@ -109,15 +118,6 @@
       "pick_hit_rate": 0.5098,
       "home_win_rate": 0.451,
       "brier": 0.6301
-    },
-    "super-lig": {
-      "league": "Süper Lig",
-      "country": "Türkiye",
-      "matches": 90,
-      "picks": 90,
-      "pick_hit_rate": 0.5444,
-      "home_win_rate": 0.4778,
-      "brier": 0.5591
     },
     "ligue-1": {
       "league": "Ligue 1",

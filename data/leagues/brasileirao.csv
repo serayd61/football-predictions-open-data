@@ -84,6 +84,9 @@ fixture_id,kickoff_utc,league,league_slug,country,home_team,away_team,home_score
 5103628,2026-09-13T19:00:00.000Z,Brasileirão,brasileirao,Brazil,Mirassol,Vitória,2,2,X,0.5417,0.2823,0.176,1.525,0.767,1,0,dc-1.0,https://footballanalytics.pro/en/matches/mirassol-vs-vitoria-5103628
 5103624,2026-09-13T20:30:00.000Z,Brasileirão,brasileirao,Brazil,Flamengo,Corinthians,2,1,1,0.6846,0.2225,0.0929,1.897,0.565,1,1,dc-1.0,https://footballanalytics.pro/en/matches/flamengo-vs-corinthians-5103624
 5103632,2026-09-14T23:00:00.000Z,Brasileirão,brasileirao,Brazil,Bahia,Remo,2,1,1,0.6036,0.225,0.1713,2.075,1.034,1,1,dc-1.0,https://footballanalytics.pro/en/matches/bahia-vs-remo-5103632
+5103648,2026-10-07T22:30:00.000Z,Brasileirão,brasileirao,Brazil,RB Bragantino,Mirassol,1,1,X,0.413,0.2963,0.2908,1.352,1.097,1,0,dc-1.0,https://footballanalytics.pro/en/matches/rb-bragantino-vs-mirassol-5103648
+5103650,2026-10-07T22:30:00.000Z,Brasileirão,brasileirao,Brazil,Internacional,Corinthians,2,1,1,0.3873,0.3256,0.2871,1.14,0.945,1,1,dc-1.0,https://footballanalytics.pro/en/matches/internacional-vs-corinthians-5103650
+5103653,2026-10-07T22:30:00.000Z,Brasileirão,brasileirao,Brazil,Remo,Grêmio,1,1,X,0.4058,0.2885,0.3057,1.395,1.182,1,0,dc-1.0,https://footballanalytics.pro/en/matches/remo-vs-gremio-5103653
 5103652,2026-10-07T23:00:00.000Z,Brasileirão,brasileirao,Brazil,Vitória,Chapecoense,4,0,1,0.485,0.2751,0.2399,1.582,1.05,1,1,dc-1.0,https://footballanalytics.pro/en/matches/vitoria-vs-chapecoense-5103652
 5103645,2026-10-07T23:30:00.000Z,Brasileirão,brasileirao,Brazil,Botafogo,Vasco da Gama,1,2,2,0.5231,0.2404,0.2365,1.941,1.259,1,0,dc-1.0,https://footballanalytics.pro/en/matches/botafogo-vs-vasco-da-gama-5103645
 5103649,2026-10-08T00:30:00.000Z,Brasileirão,brasileirao,Brazil,Cruzeiro,São Paulo,2,0,1,0.5418,0.2663,0.192,1.666,0.904,1,1,dc-1.0,https://footballanalytics.pro/en/matches/cruzeiro-vs-sao-paulo-5103649

@@ -383,3 +383,5 @@ fixture_id,kickoff_utc,league_slug,home_team,away_team,pick,pick_written_utc,fir
 5887714,2026-12-21T19:45:00.000Z,liga-portugal,Rio Ave,Benfica,2,2026-12-16T00:05:15.083Z,2026-12-16T01:10:28Z
 5795569,2026-12-21T21:00:00.000Z,premier-league,Chelsea,Aston Villa,1,2026-12-16T00:05:15.083Z,2026-12-16T01:10:28Z
 5887712,2026-12-21T21:45:00.000Z,liga-portugal,Famalicão,FC Porto,2,2026-12-16T00:05:15.083Z,2026-12-16T01:10:28Z
+5887711,2026-12-22T19:45:00.000Z,liga-portugal,Braga,Académico Viseu,1,2026-12-17T00:05:15.375Z,2026-12-17T11:40:17Z
+5887716,2026-12-22T21:45:00.000Z,liga-portugal,Sporting CP,Estoril,1,2026-12-17T00:05:15.375Z,2026-12-17T11:40:17Z

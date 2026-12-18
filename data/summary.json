@@ -2,13 +2,13 @@
   "source": "https://footballanalytics.pro/data/all.csv",
   "license": "CC-BY-4.0",
   "first_kickoff_utc": "2026-06-07T15:00:00.000Z",
-  "last_kickoff_utc": "2026-12-16T20:00:00.000Z",
+  "last_kickoff_utc": "2026-12-17T21:00:00.000Z",
   "all": {
-    "matches": 2052,
-    "picks": 2052,
-    "pick_hit_rate": 0.5195,
-    "home_win_rate": 0.4469,
-    "brier": 0.5966
+    "matches": 2070,
+    "picks": 2070,
+    "pick_hit_rate": 0.5203,
+    "home_win_rate": 0.4478,
+    "brier": 0.5962
   },
   "leagues": {
     "championship": {
@@ -41,11 +41,11 @@
     "ekstraklasa": {
       "league": "Ekstraklasa",
       "country": "Poland",
-      "matches": 156,
-      "picks": 156,
-      "pick_hit_rate": 0.5256,
-      "home_win_rate": 0.4808,
-      "brier": 0.6013
+      "matches": 157,
+      "picks": 157,
+      "pick_hit_rate": 0.5223,
+      "home_win_rate": 0.4777,
+      "brier": 0.6037
     },
     "eliteserien": {
       "league": "Eliteserien",
@@ -137,6 +137,15 @@
       "home_win_rate": 0.4933,
       "brier": 0.6152
     },
+    "conference-league": {
+      "league": "Conference League",
+      "country": "Europe",
+      "matches": 68,
+      "picks": 68,
+      "pick_hit_rate": 0.5294,
+      "home_win_rate": 0.5294,
+      "brier": 0.5884
+    },
     "europa-league": {
       "league": "Europa League",
       "country": "Europe",
@@ -145,15 +154,6 @@
       "pick_hit_rate": 0.5,
       "home_win_rate": 0.4074,
       "brier": 0.6293
-    },
-    "conference-league": {
-      "league": "Conference League",
-      "country": "Europe",
-      "matches": 51,
-      "picks": 51,
-      "pick_hit_rate": 0.4902,
-      "home_win_rate": 0.5098,
-      "brier": 0.6121
     },
     "champions-league": {
       "league": "Champions League",

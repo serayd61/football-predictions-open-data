@@ -14,19 +14,19 @@ Nothing is filtered by outcome. The losing picks are in the file next to the win
 ## Current snapshot
 
 <!-- stats:start -->
-**2,052 settled matches · 17 competitions · 2026-06-07 to 2026-12-16**
+**2,070 settled matches · 17 competitions · 2026-06-07 to 2026-12-17**
 
 | | Value | Reference |
 |---|---|---|
-| Pick hit rate (1X2) | 51.9% | always picking the home side: 44.7% |
-| Brier score (sum over 1/X/2, lower is better) | 0.5966 | uniform ⅓ guess: 0.6667 |
+| Pick hit rate (1X2) | 52.0% | always picking the home side: 44.8% |
+| Brier score (sum over 1/X/2, lower is better) | 0.5962 | uniform ⅓ guess: 0.6667 |
 
 | Competition | Matches | Pick hit rate | Brier | File |
 |---|---:|---:|---:|---|
 | Championship | 219 | 43.4% | 0.6660 | [`championship.csv`](data/leagues/championship.csv) |
 | Brasileirão | 185 | 52.4% | 0.5991 | [`brasileirao.csv`](data/leagues/brasileirao.csv) |
 | 1. Divisjon | 161 | 55.3% | 0.5748 | [`1-divisjon.csv`](data/leagues/1-divisjon.csv) |
-| Ekstraklasa | 156 | 52.6% | 0.6013 | [`ekstraklasa.csv`](data/leagues/ekstraklasa.csv) |
+| Ekstraklasa | 157 | 52.2% | 0.6037 | [`ekstraklasa.csv`](data/leagues/ekstraklasa.csv) |
 | Eliteserien | 148 | 54.7% | 0.5582 | [`eliteserien.csv`](data/leagues/eliteserien.csv) |
 | LaLiga | 148 | 52.0% | 0.5688 | [`la-liga.csv`](data/leagues/la-liga.csv) |
 | Serie A | 136 | 59.6% | 0.5511 | [`serie-a.csv`](data/leagues/serie-a.csv) |
@@ -37,8 +37,8 @@ Nothing is filtered by outcome. The losing picks are in the file next to the win
 | Superligaen | 102 | 51.0% | 0.6301 | [`superligaen.csv`](data/leagues/superligaen.csv) |
 | Ligue 1 | 85 | 54.1% | 0.6092 | [`ligue-1.csv`](data/leagues/ligue-1.csv) |
 | Bundesliga | 75 | 53.3% | 0.6152 | [`bundesliga.csv`](data/leagues/bundesliga.csv) |
+| Conference League | 68 | 52.9% | 0.5884 | [`conference-league.csv`](data/leagues/conference-league.csv) |
 | Europa League | 54 | 50.0% | 0.6293 | [`europa-league.csv`](data/leagues/europa-league.csv) |
-| Conference League | 51 | 49.0% | 0.6121 | [`conference-league.csv`](data/leagues/conference-league.csv) |
 | Champions League | 45 | 48.9% | 0.6306 | [`champions-league.csv`](data/leagues/champions-league.csv) |
 <!-- stats:end -->
 

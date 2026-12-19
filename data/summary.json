@@ -2,23 +2,23 @@
   "source": "https://footballanalytics.pro/data/all.csv",
   "license": "CC-BY-4.0",
   "first_kickoff_utc": "2026-06-07T15:00:00.000Z",
-  "last_kickoff_utc": "2026-12-17T21:00:00.000Z",
+  "last_kickoff_utc": "2026-12-18T21:00:00.000Z",
   "all": {
-    "matches": 2070,
-    "picks": 2070,
-    "pick_hit_rate": 0.5203,
-    "home_win_rate": 0.4478,
-    "brier": 0.5962
+    "matches": 2074,
+    "picks": 2074,
+    "pick_hit_rate": 0.5212,
+    "home_win_rate": 0.4479,
+    "brier": 0.5956
   },
   "leagues": {
     "championship": {
       "league": "Championship",
       "country": "England",
-      "matches": 219,
-      "picks": 219,
-      "pick_hit_rate": 0.4338,
-      "home_win_rate": 0.4338,
-      "brier": 0.666
+      "matches": 220,
+      "picks": 220,
+      "pick_hit_rate": 0.4364,
+      "home_win_rate": 0.4364,
+      "brier": 0.6651
     },
     "brasileirao": {
       "league": "Brasileirão",
@@ -68,11 +68,11 @@
     "serie-a": {
       "league": "Serie A",
       "country": "Italy",
-      "matches": 136,
-      "picks": 136,
-      "pick_hit_rate": 0.5956,
-      "home_win_rate": 0.4559,
-      "brier": 0.5511
+      "matches": 138,
+      "picks": 138,
+      "pick_hit_rate": 0.6014,
+      "home_win_rate": 0.4493,
+      "brier": 0.5475
     },
     "premier-league": {
       "league": "Premier League",
@@ -131,11 +131,11 @@
     "bundesliga": {
       "league": "Bundesliga",
       "country": "Germany",
-      "matches": 75,
-      "picks": 75,
-      "pick_hit_rate": 0.5333,
-      "home_win_rate": 0.4933,
-      "brier": 0.6152
+      "matches": 76,
+      "picks": 76,
+      "pick_hit_rate": 0.5395,
+      "home_win_rate": 0.5,
+      "brier": 0.6075
     },
     "conference-league": {
       "league": "Conference League",

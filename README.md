@@ -14,12 +14,12 @@ Nothing is filtered by outcome. The losing picks are in the file next to the win
 ## Current snapshot
 
 <!-- stats:start -->
-**2,104 settled matches · 17 competitions · 2026-06-07 to 2026-12-19**
+**2,111 settled matches · 17 competitions · 2026-06-07 to 2026-12-20**
 
 | | Value | Reference |
 |---|---|---|
-| Pick hit rate (1X2) | 52.0% | always picking the home side: 44.8% |
-| Brier score (sum over 1/X/2, lower is better) | 0.5960 | uniform ⅓ guess: 0.6667 |
+| Pick hit rate (1X2) | 52.1% | always picking the home side: 44.9% |
+| Brier score (sum over 1/X/2, lower is better) | 0.5953 | uniform ⅓ guess: 0.6667 |
 
 | Competition | Matches | Pick hit rate | Brier | File |
 |---|---:|---:|---:|---|
@@ -27,10 +27,10 @@ Nothing is filtered by outcome. The losing picks are in the file next to the win
 | Brasileirão | 185 | 52.4% | 0.5991 | [`brasileirao.csv`](data/leagues/brasileirao.csv) |
 | 1. Divisjon | 161 | 55.3% | 0.5748 | [`1-divisjon.csv`](data/leagues/1-divisjon.csv) |
 | Ekstraklasa | 157 | 52.2% | 0.6037 | [`ekstraklasa.csv`](data/leagues/ekstraklasa.csv) |
-| LaLiga | 152 | 52.6% | 0.5628 | [`la-liga.csv`](data/leagues/la-liga.csv) |
+| LaLiga | 153 | 52.9% | 0.5600 | [`la-liga.csv`](data/leagues/la-liga.csv) |
 | Eliteserien | 148 | 54.7% | 0.5582 | [`eliteserien.csv`](data/leagues/eliteserien.csv) |
-| Serie A | 141 | 59.6% | 0.5515 | [`serie-a.csv`](data/leagues/serie-a.csv) |
-| Premier League | 139 | 45.3% | 0.6322 | [`premier-league.csv`](data/leagues/premier-league.csv) |
+| Serie A | 144 | 60.4% | 0.5485 | [`serie-a.csv`](data/leagues/serie-a.csv) |
+| Premier League | 142 | 45.8% | 0.6282 | [`premier-league.csv`](data/leagues/premier-league.csv) |
 | Eredivisie | 123 | 51.2% | 0.6103 | [`eredivisie.csv`](data/leagues/eredivisie.csv) |
 | Liga Portugal | 119 | 55.5% | 0.5419 | [`liga-portugal.csv`](data/leagues/liga-portugal.csv) |
 | Süper Lig | 113 | 55.8% | 0.5442 | [`super-lig.csv`](data/leagues/super-lig.csv) |

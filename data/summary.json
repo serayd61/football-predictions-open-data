@@ -2,13 +2,13 @@
   "source": "https://footballanalytics.pro/data/all.csv",
   "license": "CC-BY-4.0",
   "first_kickoff_utc": "2026-06-07T15:00:00.000Z",
-  "last_kickoff_utc": "2026-12-19T21:30:00.000Z",
+  "last_kickoff_utc": "2026-12-20T15:00:00.000Z",
   "all": {
-    "matches": 2104,
-    "picks": 2104,
-    "pick_hit_rate": 0.52,
-    "home_win_rate": 0.4482,
-    "brier": 0.596
+    "matches": 2111,
+    "picks": 2111,
+    "pick_hit_rate": 0.5211,
+    "home_win_rate": 0.4486,
+    "brier": 0.5953
   },
   "leagues": {
     "championship": {
@@ -50,11 +50,11 @@
     "la-liga": {
       "league": "LaLiga",
       "country": "Spain",
-      "matches": 152,
-      "picks": 152,
-      "pick_hit_rate": 0.5263,
-      "home_win_rate": 0.4145,
-      "brier": 0.5628
+      "matches": 153,
+      "picks": 153,
+      "pick_hit_rate": 0.5294,
+      "home_win_rate": 0.4183,
+      "brier": 0.56
     },
     "eliteserien": {
       "league": "Eliteserien",
@@ -68,20 +68,20 @@
     "serie-a": {
       "league": "Serie A",
       "country": "Italy",
-      "matches": 141,
-      "picks": 141,
-      "pick_hit_rate": 0.5957,
-      "home_win_rate": 0.4468,
-      "brier": 0.5515
+      "matches": 144,
+      "picks": 144,
+      "pick_hit_rate": 0.6042,
+      "home_win_rate": 0.4444,
+      "brier": 0.5485
     },
     "premier-league": {
       "league": "Premier League",
       "country": "England",
-      "matches": 139,
-      "picks": 139,
-      "pick_hit_rate": 0.4532,
-      "home_win_rate": 0.4101,
-      "brier": 0.6322
+      "matches": 142,
+      "picks": 142,
+      "pick_hit_rate": 0.4577,
+      "home_win_rate": 0.4155,
+      "brier": 0.6282
     },
     "eredivisie": {
       "league": "Eredivisie",

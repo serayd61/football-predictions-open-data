@@ -2103,3 +2103,10 @@ fixture_id,kickoff_utc,league,league_slug,country,home_team,away_team,home_score
 5749791,2026-12-19T20:45:00.000Z,Serie A,serie-a,Italy,Roma,Juventus,0,3,2,0.5723,0.2417,0.1859,1.904,1.009,1,0,dc-1.0,https://footballanalytics.pro/en/matches/roma-vs-juventus-5749791
 5868175,2026-12-19T21:00:00.000Z,LaLiga,la-liga,Spain,Barcelona,Real Sociedad,3,0,1,0.9219,0.0508,0.0273,4.931,1.082,1,1,dc-1.0,https://footballanalytics.pro/en/matches/barcelona-vs-real-sociedad-5868175
 5887710,2026-12-19T21:30:00.000Z,Liga Portugal,liga-portugal,Portugal,Arouca,Casa Pia AC,1,1,X,0.5731,0.2767,0.1502,1.552,0.677,1,0,dc-1.0,https://footballanalytics.pro/en/matches/arouca-vs-casa-pia-ac-5887710
+5749793,2026-12-20T12:30:00.000Z,Serie A,serie-a,Italy,Fiorentina,Bologna,1,3,2,0.2915,0.2912,0.4173,1.127,1.393,2,1,dc-1.0,https://footballanalytics.pro/en/matches/fiorentina-vs-bologna-5749793
+5868178,2026-12-20T14:00:00.000Z,LaLiga,la-liga,Spain,Rayo Vallecano,Málaga,3,2,1,0.7054,0.2003,0.0943,2.137,0.666,1,1,dc-1.0,https://footballanalytics.pro/en/matches/rayo-vallecano-vs-malaga-5868178
+5749798,2026-12-20T15:00:00.000Z,Serie A,serie-a,Italy,Torino,Cagliari,1,0,1,0.4711,0.2932,0.2357,1.431,0.943,1,1,dc-1.0,https://footballanalytics.pro/en/matches/torino-vs-cagliari-5749798
+5749799,2026-12-20T15:00:00.000Z,Serie A,serie-a,Italy,Venezia,Monza,1,2,2,0.1922,0.2564,0.5514,0.956,1.759,2,1,dc-1.0,https://footballanalytics.pro/en/matches/venezia-vs-monza-5749799
+5795568,2026-12-20T15:00:00.000Z,Premier League,premier-league,England,Brighton & Hove Albion,Ipswich Town,4,0,1,0.7879,0.1478,0.0643,2.655,0.673,1,1,dc-1.0,https://footballanalytics.pro/en/matches/brighton-hove-albion-vs-ipswich-town-5795568
+5795573,2026-12-20T15:00:00.000Z,Premier League,premier-league,England,Nottingham Forest,Everton,2,1,1,0.445,0.3006,0.2544,1.358,0.968,1,1,dc-1.0,https://footballanalytics.pro/en/matches/nottingham-forest-vs-everton-5795573
+5795574,2026-12-20T15:00:00.000Z,Premier League,premier-league,England,Sunderland,Crystal Palace,2,2,X,0.4559,0.2816,0.2625,1.508,1.092,1,0,dc-1.0,https://footballanalytics.pro/en/matches/sunderland-vs-crystal-palace-5795574

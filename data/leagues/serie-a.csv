@@ -138,3 +138,5 @@ fixture_id,kickoff_utc,league,league_slug,country,home_team,away_team,home_score
 5749794,2026-12-18T18:30:00.000Z,Serie A,serie-a,Italy,Frosinone,Lazio,2,6,2,0.3593,0.2158,0.4249,1.989,2.162,2,1,dc-1.0,https://footballanalytics.pro/en/matches/frosinone-vs-lazio-5749794
 5749796,2026-12-18T20:45:00.000Z,Serie A,serie-a,Italy,Lecce,Inter,1,5,2,0.0921,0.1581,0.7497,0.903,2.725,2,1,dc-1.0,https://footballanalytics.pro/en/matches/lecce-vs-inter-5749796
 5749797,2026-12-19T15:00:00.000Z,Serie A,serie-a,Italy,Sassuolo,Parma,4,1,1,0.4488,0.3119,0.2393,1.289,0.872,1,1,dc-1.0,https://footballanalytics.pro/en/matches/sassuolo-vs-parma-5749797
+5749790,2026-12-19T18:00:00.000Z,Serie A,serie-a,Italy,Milan,Como,1,1,X,0.3282,0.3166,0.3552,1.082,1.136,2,0,dc-1.0,https://footballanalytics.pro/en/matches/milan-vs-como-5749790
+5749791,2026-12-19T20:45:00.000Z,Serie A,serie-a,Italy,Roma,Juventus,0,3,2,0.5723,0.2417,0.1859,1.904,1.009,1,0,dc-1.0,https://footballanalytics.pro/en/matches/roma-vs-juventus-5749791

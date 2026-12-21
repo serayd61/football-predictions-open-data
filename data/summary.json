@@ -2,13 +2,13 @@
   "source": "https://footballanalytics.pro/data/all.csv",
   "license": "CC-BY-4.0",
   "first_kickoff_utc": "2026-06-07T15:00:00.000Z",
-  "last_kickoff_utc": "2026-12-20T15:00:00.000Z",
+  "last_kickoff_utc": "2026-12-20T16:30:00.000Z",
   "all": {
-    "matches": 2111,
-    "picks": 2111,
-    "pick_hit_rate": 0.5211,
-    "home_win_rate": 0.4486,
-    "brier": 0.5953
+    "matches": 2114,
+    "picks": 2114,
+    "pick_hit_rate": 0.5213,
+    "home_win_rate": 0.4484,
+    "brier": 0.5952
   },
   "leagues": {
     "championship": {
@@ -50,11 +50,11 @@
     "la-liga": {
       "league": "LaLiga",
       "country": "Spain",
-      "matches": 153,
-      "picks": 153,
-      "pick_hit_rate": 0.5294,
-      "home_win_rate": 0.4183,
-      "brier": 0.56
+      "matches": 154,
+      "picks": 154,
+      "pick_hit_rate": 0.5325,
+      "home_win_rate": 0.4156,
+      "brier": 0.5593
     },
     "eliteserien": {
       "league": "Eliteserien",
@@ -95,11 +95,11 @@
     "liga-portugal": {
       "league": "Liga Portugal",
       "country": "Portugal",
-      "matches": 119,
-      "picks": 119,
-      "pick_hit_rate": 0.5546,
-      "home_win_rate": 0.4034,
-      "brier": 0.5419
+      "matches": 120,
+      "picks": 120,
+      "pick_hit_rate": 0.55,
+      "home_win_rate": 0.4,
+      "brier": 0.5435
     },
     "super-lig": {
       "league": "Süper Lig",
@@ -131,11 +131,11 @@
     "bundesliga": {
       "league": "Bundesliga",
       "country": "Germany",
-      "matches": 81,
-      "picks": 81,
-      "pick_hit_rate": 0.5309,
-      "home_win_rate": 0.5062,
-      "brier": 0.6082
+      "matches": 82,
+      "picks": 82,
+      "pick_hit_rate": 0.5366,
+      "home_win_rate": 0.5122,
+      "brier": 0.6049
     },
     "conference-league": {
       "league": "Conference League",

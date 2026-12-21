@@ -80,3 +80,4 @@ fixture_id,kickoff_utc,league,league_slug,country,home_team,away_team,home_score
 5881263,2026-12-19T15:30:00.000Z,Bundesliga,bundesliga,Germany,Elversberg,Hamburger SV,1,1,X,0.6982,0.1694,0.1324,2.776,1.194,1,0,dc-1.0,https://footballanalytics.pro/en/matches/elversberg-vs-hamburger-sv-5881263
 5881265,2026-12-19T15:30:00.000Z,Bundesliga,bundesliga,Germany,Mainz 05,1. FC Köln,2,2,X,0.4526,0.2523,0.2951,1.769,1.4,1,0,dc-1.0,https://footballanalytics.pro/en/matches/mainz-05-vs-1-fc-koln-5881265
 5881266,2026-12-19T18:30:00.000Z,Bundesliga,bundesliga,Germany,RB Leipzig,Borussia Dortmund,2,0,1,0.3596,0.2605,0.38,1.523,1.57,2,0,dc-1.0,https://footballanalytics.pro/en/matches/rb-leipzig-vs-borussia-dortmund-5881266
+5881264,2026-12-20T15:30:00.000Z,Bundesliga,bundesliga,Germany,Freiburg,VfB Stuttgart,2,1,1,0.5265,0.2363,0.2372,1.99,1.293,1,1,dc-1.0,https://footballanalytics.pro/en/matches/freiburg-vs-vfb-stuttgart-5881264

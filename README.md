@@ -14,11 +14,11 @@ Nothing is filtered by outcome. The losing picks are in the file next to the win
 ## Current snapshot
 
 <!-- stats:start -->
-**2,114 settled matches · 17 competitions · 2026-06-07 to 2026-12-20**
+**2,145 settled matches · 17 competitions · 2026-06-07 to 2026-12-21**
 
 | | Value | Reference |
 |---|---|---|
-| Pick hit rate (1X2) | 52.1% | always picking the home side: 44.8% |
+| Pick hit rate (1X2) | 52.1% | always picking the home side: 44.7% |
 | Brier score (sum over 1/X/2, lower is better) | 0.5952 | uniform ⅓ guess: 0.6667 |
 
 | Competition | Matches | Pick hit rate | Brier | File |
@@ -27,16 +27,16 @@ Nothing is filtered by outcome. The losing picks are in the file next to the win
 | Brasileirão | 185 | 52.4% | 0.5991 | [`brasileirao.csv`](data/leagues/brasileirao.csv) |
 | 1. Divisjon | 161 | 55.3% | 0.5748 | [`1-divisjon.csv`](data/leagues/1-divisjon.csv) |
 | Ekstraklasa | 157 | 52.2% | 0.6037 | [`ekstraklasa.csv`](data/leagues/ekstraklasa.csv) |
-| LaLiga | 154 | 53.2% | 0.5593 | [`la-liga.csv`](data/leagues/la-liga.csv) |
+| LaLiga | 157 | 53.5% | 0.5570 | [`la-liga.csv`](data/leagues/la-liga.csv) |
 | Eliteserien | 148 | 54.7% | 0.5582 | [`eliteserien.csv`](data/leagues/eliteserien.csv) |
-| Serie A | 144 | 60.4% | 0.5485 | [`serie-a.csv`](data/leagues/serie-a.csv) |
-| Premier League | 142 | 45.8% | 0.6282 | [`premier-league.csv`](data/leagues/premier-league.csv) |
-| Eredivisie | 123 | 51.2% | 0.6103 | [`eredivisie.csv`](data/leagues/eredivisie.csv) |
-| Liga Portugal | 120 | 55.0% | 0.5435 | [`liga-portugal.csv`](data/leagues/liga-portugal.csv) |
-| Süper Lig | 113 | 55.8% | 0.5442 | [`super-lig.csv`](data/leagues/super-lig.csv) |
+| Serie A | 146 | 59.6% | 0.5516 | [`serie-a.csv`](data/leagues/serie-a.csv) |
+| Premier League | 144 | 45.8% | 0.6251 | [`premier-league.csv`](data/leagues/premier-league.csv) |
+| Eredivisie | 132 | 51.5% | 0.6055 | [`eredivisie.csv`](data/leagues/eredivisie.csv) |
+| Liga Portugal | 124 | 54.8% | 0.5419 | [`liga-portugal.csv`](data/leagues/liga-portugal.csv) |
+| Süper Lig | 122 | 54.9% | 0.5597 | [`super-lig.csv`](data/leagues/super-lig.csv) |
 | Superligaen | 102 | 51.0% | 0.6301 | [`superligaen.csv`](data/leagues/superligaen.csv) |
 | Ligue 1 | 85 | 54.1% | 0.6092 | [`ligue-1.csv`](data/leagues/ligue-1.csv) |
-| Bundesliga | 82 | 53.7% | 0.6049 | [`bundesliga.csv`](data/leagues/bundesliga.csv) |
+| Bundesliga | 84 | 53.6% | 0.6040 | [`bundesliga.csv`](data/leagues/bundesliga.csv) |
 | Conference League | 68 | 52.9% | 0.5884 | [`conference-league.csv`](data/leagues/conference-league.csv) |
 | Europa League | 54 | 50.0% | 0.6293 | [`europa-league.csv`](data/leagues/europa-league.csv) |
 | Champions League | 45 | 48.9% | 0.6306 | [`champions-league.csv`](data/leagues/champions-league.csv) |

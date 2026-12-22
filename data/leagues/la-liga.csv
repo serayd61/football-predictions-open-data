@@ -153,3 +153,6 @@ fixture_id,kickoff_utc,league,league_slug,country,home_team,away_team,home_score
 5868175,2026-12-19T21:00:00.000Z,LaLiga,la-liga,Spain,Barcelona,Real Sociedad,3,0,1,0.9219,0.0508,0.0273,4.931,1.082,1,1,dc-1.0,https://footballanalytics.pro/en/matches/barcelona-vs-real-sociedad-5868175
 5868178,2026-12-20T14:00:00.000Z,LaLiga,la-liga,Spain,Rayo Vallecano,Málaga,3,2,1,0.7054,0.2003,0.0943,2.137,0.666,1,1,dc-1.0,https://footballanalytics.pro/en/matches/rayo-vallecano-vs-malaga-5868178
 5868173,2026-12-20T16:15:00.000Z,LaLiga,la-liga,Spain,Celta Vigo,Atlético Madrid,0,2,2,0.2695,0.2834,0.4471,1.105,1.486,2,1,dc-1.0,https://footballanalytics.pro/en/matches/celta-vigo-vs-atletico-madrid-5868173
+5868171,2026-12-20T18:30:00.000Z,LaLiga,la-liga,Spain,Deportivo Alavés,Elche,2,0,1,0.5026,0.2623,0.2352,1.706,1.107,1,1,dc-1.0,https://footballanalytics.pro/en/matches/deportivo-alaves-vs-elche-5868171
+5868176,2026-12-20T18:30:00.000Z,LaLiga,la-liga,Spain,Getafe,Levante,1,0,1,0.2799,0.3432,0.3769,0.859,1.04,2,0,dc-1.0,https://footballanalytics.pro/en/matches/getafe-vs-levante-5868176
+5868174,2026-12-20T21:00:00.000Z,LaLiga,la-liga,Spain,Deportivo A Coruña,Real Madrid,0,3,2,0.1141,0.2108,0.6751,0.757,2.096,2,1,dc-1.0,https://footballanalytics.pro/en/matches/deportivo-a-coruna-vs-real-madrid-5868174

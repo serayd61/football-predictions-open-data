@@ -81,3 +81,5 @@ fixture_id,kickoff_utc,league,league_slug,country,home_team,away_team,home_score
 5881265,2026-12-19T15:30:00.000Z,Bundesliga,bundesliga,Germany,Mainz 05,1. FC Köln,2,2,X,0.4526,0.2523,0.2951,1.769,1.4,1,0,dc-1.0,https://footballanalytics.pro/en/matches/mainz-05-vs-1-fc-koln-5881265
 5881266,2026-12-19T18:30:00.000Z,Bundesliga,bundesliga,Germany,RB Leipzig,Borussia Dortmund,2,0,1,0.3596,0.2605,0.38,1.523,1.57,2,0,dc-1.0,https://footballanalytics.pro/en/matches/rb-leipzig-vs-borussia-dortmund-5881266
 5881264,2026-12-20T15:30:00.000Z,Bundesliga,bundesliga,Germany,Freiburg,VfB Stuttgart,2,1,1,0.5265,0.2363,0.2372,1.99,1.293,1,1,dc-1.0,https://footballanalytics.pro/en/matches/freiburg-vs-vfb-stuttgart-5881264
+5881268,2026-12-20T17:30:00.000Z,Bundesliga,bundesliga,Germany,Union Berlin,Hoffenheim,1,5,2,0.2759,0.2594,0.4647,1.279,1.711,2,1,dc-1.0,https://footballanalytics.pro/en/matches/union-berlin-vs-hoffenheim-5881268
+5881267,2026-12-20T19:30:00.000Z,Bundesliga,bundesliga,Germany,Schalke 04,Borussia Mönchengladbach,2,1,1,0.3136,0.3226,0.3638,1.02,1.119,2,0,dc-1.0,https://footballanalytics.pro/en/matches/schalke-04-vs-borussia-monchengladbach-5881267

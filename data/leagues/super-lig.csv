@@ -112,3 +112,12 @@ fixture_id,kickoff_utc,league,league_slug,country,home_team,away_team,home_score
 5904834,2026-12-13T13:00:00.000Z,Süper Lig,super-lig,Türkiye,Göztepe,Konyaspor,3,1,1,0.5128,0.2834,0.2038,1.521,0.873,1,1,dc-1.0,https://footballanalytics.pro/en/matches/goztepe-vs-konyaspor-5904834
 5904836,2026-12-13T16:00:00.000Z,Süper Lig,super-lig,Türkiye,Fenerbahçe,Trabzonspor,3,1,1,0.4121,0.2682,0.3197,1.564,1.356,1,1,dc-1.0,https://footballanalytics.pro/en/matches/fenerbahce-vs-trabzonspor-5904836
 5904830,2026-12-14T17:00:00.000Z,Süper Lig,super-lig,Türkiye,Gaziantep FK,Beşiktaş,1,3,2,0.1106,0.1889,0.7005,0.855,2.358,2,1,dc-1.0,https://footballanalytics.pro/en/matches/gaziantep-fk-vs-besiktas-5904830
+5904840,2026-12-18T18:00:00.000Z,Süper Lig,super-lig,Türkiye,Kasımpaşa,Fenerbahçe,0,0,X,0.2072,0.2417,0.5511,1.114,1.919,2,0,dc-1.0,https://footballanalytics.pro/en/matches/kas-mpasa-vs-fenerbahce-5904840
+5904842,2026-12-18T18:00:00.000Z,Süper Lig,super-lig,Türkiye,Amed Sportif,Göztepe,3,0,1,0.5757,0.2191,0.2052,2.195,1.269,1,1,dc-1.0,https://footballanalytics.pro/en/matches/amed-sportif-vs-goztepe-5904842
+5904844,2026-12-19T11:30:00.000Z,Süper Lig,super-lig,Türkiye,Konyaspor,Eyüpspor,1,0,1,0.6341,0.2518,0.1141,1.698,0.588,1,1,dc-1.0,https://footballanalytics.pro/en/matches/konyaspor-vs-eyupspor-5904844
+5904841,2026-12-19T14:00:00.000Z,Süper Lig,super-lig,Türkiye,Başakşehir,Erzurumspor FK,1,1,X,0.7355,0.1827,0.0818,2.284,0.652,1,0,dc-1.0,https://footballanalytics.pro/en/matches/basaksehir-vs-erzurumspor-fk-5904841
+5904845,2026-12-19T17:00:00.000Z,Süper Lig,super-lig,Türkiye,Galatasaray,Alanyaspor,1,1,X,0.7958,0.1398,0.0644,2.797,0.728,1,0,dc-1.0,https://footballanalytics.pro/en/matches/galatasaray-vs-alanyaspor-5904845
+5904843,2026-12-20T11:30:00.000Z,Süper Lig,super-lig,Türkiye,Gençlerbirliği,Çorum FK,2,1,1,0.4153,0.2591,0.3256,1.65,1.443,1,1,dc-1.0,https://footballanalytics.pro/en/matches/genclerbirligi-vs-corum-fk-5904843
+5904847,2026-12-20T14:00:00.000Z,Süper Lig,super-lig,Türkiye,Samsunspor,Gaziantep FK,1,1,X,0.5662,0.2372,0.1966,1.963,1.091,1,0,dc-1.0,https://footballanalytics.pro/en/matches/samsunspor-vs-gaziantep-fk-5904847
+5904846,2026-12-20T17:00:00.000Z,Süper Lig,super-lig,Türkiye,Beşiktaş,Rizespor,3,0,1,0.6476,0.197,0.1554,2.412,1.135,1,1,dc-1.0,https://footballanalytics.pro/en/matches/besiktas-vs-rizespor-5904846
+5904839,2026-12-21T18:00:00.000Z,Süper Lig,super-lig,Türkiye,Trabzonspor,Kocaelispor,0,1,2,0.5756,0.2853,0.1391,1.48,0.601,1,0,dc-1.0,https://footballanalytics.pro/en/matches/trabzonspor-vs-kocaelispor-5904839

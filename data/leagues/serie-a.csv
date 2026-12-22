@@ -143,3 +143,5 @@ fixture_id,kickoff_utc,league,league_slug,country,home_team,away_team,home_score
 5749793,2026-12-20T12:30:00.000Z,Serie A,serie-a,Italy,Fiorentina,Bologna,1,3,2,0.2915,0.2912,0.4173,1.127,1.393,2,1,dc-1.0,https://footballanalytics.pro/en/matches/fiorentina-vs-bologna-5749793
 5749798,2026-12-20T15:00:00.000Z,Serie A,serie-a,Italy,Torino,Cagliari,1,0,1,0.4711,0.2932,0.2357,1.431,0.943,1,1,dc-1.0,https://footballanalytics.pro/en/matches/torino-vs-cagliari-5749798
 5749799,2026-12-20T15:00:00.000Z,Serie A,serie-a,Italy,Venezia,Monza,1,2,2,0.1922,0.2564,0.5514,0.956,1.759,2,1,dc-1.0,https://footballanalytics.pro/en/matches/venezia-vs-monza-5749799
+5749795,2026-12-20T18:00:00.000Z,Serie A,serie-a,Italy,Genoa,Udinese,0,2,2,0.4269,0.293,0.28,1.392,1.084,1,0,dc-1.0,https://footballanalytics.pro/en/matches/genoa-vs-udinese-5749795
+5749792,2026-12-20T20:45:00.000Z,Serie A,serie-a,Italy,Atalanta,Napoli,2,2,X,0.3465,0.2928,0.3607,1.256,1.286,2,0,dc-1.0,https://footballanalytics.pro/en/matches/atalanta-vs-napoli-5749792

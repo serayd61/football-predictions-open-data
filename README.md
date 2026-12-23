@@ -14,12 +14,12 @@ Nothing is filtered by outcome. The losing picks are in the file next to the win
 ## Current snapshot
 
 <!-- stats:start -->
-**2,145 settled matches · 17 competitions · 2026-06-07 to 2026-12-21**
+**2,147 settled matches · 17 competitions · 2026-06-07 to 2026-12-22**
 
 | | Value | Reference |
 |---|---|---|
-| Pick hit rate (1X2) | 52.1% | always picking the home side: 44.7% |
-| Brier score (sum over 1/X/2, lower is better) | 0.5952 | uniform ⅓ guess: 0.6667 |
+| Pick hit rate (1X2) | 52.1% | always picking the home side: 44.8% |
+| Brier score (sum over 1/X/2, lower is better) | 0.5948 | uniform ⅓ guess: 0.6667 |
 
 | Competition | Matches | Pick hit rate | Brier | File |
 |---|---:|---:|---:|---|
@@ -32,7 +32,7 @@ Nothing is filtered by outcome. The losing picks are in the file next to the win
 | Serie A | 146 | 59.6% | 0.5516 | [`serie-a.csv`](data/leagues/serie-a.csv) |
 | Premier League | 144 | 45.8% | 0.6251 | [`premier-league.csv`](data/leagues/premier-league.csv) |
 | Eredivisie | 132 | 51.5% | 0.6055 | [`eredivisie.csv`](data/leagues/eredivisie.csv) |
-| Liga Portugal | 124 | 54.8% | 0.5419 | [`liga-portugal.csv`](data/leagues/liga-portugal.csv) |
+| Liga Portugal | 126 | 55.6% | 0.5365 | [`liga-portugal.csv`](data/leagues/liga-portugal.csv) |
 | Süper Lig | 122 | 54.9% | 0.5597 | [`super-lig.csv`](data/leagues/super-lig.csv) |
 | Superligaen | 102 | 51.0% | 0.6301 | [`superligaen.csv`](data/leagues/superligaen.csv) |
 | Ligue 1 | 85 | 54.1% | 0.6092 | [`ligue-1.csv`](data/leagues/ligue-1.csv) |
